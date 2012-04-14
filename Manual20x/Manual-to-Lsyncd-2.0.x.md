@@ -12,18 +12,7 @@ Contents
 * **[Layer 3 Config: Simple onAction](Layer 3 Config)**
 * **[Layer 2 Config: Advanced onAction](Layer 2 Config)**
 * **[Layer 1 Config: Inles](Layer 1 Config)**
-
-
-= Examples =
-== Layer 4 Examples ==
-
-== Layer 3 Examples ==
- * [ExampleGForce Forces a local directory tree to be read/writable by a group.] 
-
-== Layer 2 Examples ==
-
-== Layer 1 Examples ==
- * [ExampleAutoImageMagic Creates a "magic" directory in which all images placed into will be converted to other file formats]
+* **[Examples]]
 
 = Developer Manual =
 
