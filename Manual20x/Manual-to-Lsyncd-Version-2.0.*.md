@@ -1,9 +1,3 @@
-Manual to Lsyncd Version 2.0.*
-
-Contents
-========
-[[TOC]]
-
 Introduction
 ============
 This manual aims to be a full documentation of Lsyncd version 2.0 capabilities and to go into detail about its configuration script interface.
@@ -134,18 +128,19 @@ The Configuration File
 Lsyncd configurations files are valid [http://www.lua.org/ Lua syntax]. It is designed to be simple yet potent. While rich configuration and simplicity are not opposites by themselves some trade-offs are inevitable. Do achieve both goals as far as possible, Lsyncd configuration can be done at different layers. Lower layers add adaptability while the interface becomes a bit more engaging.
 
 Settings
-========
+--------
 
 For scripts of all layers, with the global variable {{{settings}}} daemon-wide configurations can be specified. Every settings has to have a key and value. 
 
 For example following code will instruct Lsyncd to log into {{{/tmp/lsyncd.log}}}, periodically update the file {{{/tmp/lsyncd.status}}} with its status and to not detach as a daemon.
-{{{
+
+```Lua
 settings = {
    logfile    = "/tmp/lsyncd.log",
    statusFile = "/tmp/lsyncd.status",
    nodaemon   = true,
 }
-}}}
+```
 
 Valid keys for settings are:
 || logfile         || = || FILENAME || logs into this file                         ||
