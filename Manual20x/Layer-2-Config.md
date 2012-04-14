@@ -1,5 +1,5 @@
-Layer 2 Configuration: Advanced onAction Commands
-=================================================
+Layer 2 Configuration: Advanced onAction
+========================================
 
 While Layer 4 and 3 feel like normal configuration files, Layer 2 and 1 enter the realm of coding. It is thus supposed you have some coding knowledge when using Layer 2 or 1.
 
@@ -7,7 +7,7 @@ Instead of designating actions as strings as in Layer 3 Lua functions can used t
 
 This example will convert any file with the suffix ".ps" created in a directory into a PDF.
 
-{{{
+```Lua
 autopdf = {
     onCreate = function(event)
         log("Normal", "got an onCreate Event")
@@ -21,30 +21,36 @@ The function can take any valid Lua code.
 
 Lsyncd provides you a set of functions to be used in user scripts.
 
-==== log(Category, ...) ====
+log(Category, ...)
+------------------
 Logs a message into file/stdout/syslog. The first parameter is the logging category all others are strings to be logged. A logging category must start with a capital letter. "Normal" and "Error" are standard categories for log messages. All others are categories for debugging.
 
-==== spawn(Event, Binary, ...) ====
+spawn(Event, Binary, ...)
+--------------------------
 Spawns a new process associated with the event (or event list, see below) as first parameter. The second parameter specifies to binary to call. All others are arguments for the binary. 
 
 If the third parameter is "<" it and the forth will not be passed as argument to the binary. The forth parameter is a string that will piped through stdin to the binary.
 
-Do not use Lua's {{{os.execute}}} as differently to Lsyncd's {{{spawn()}}} it will block and thus block the whole Lsyncd daemon until the command is completed. Lsyncds {{{spawn}}} on the other hand returns immediately while the child process runs.
+Do not use Lua's ```os.execute``` as opposed to Lsyncd's ```spawn()``` it will block and thus block the whole Lsyncd daemon until the command is completed. Lsyncd's ```spawn``` on the other hand returns immediately while the child process runs.
 
-===== spawnShell(Event, Command, ... ) =====
+spawnShell(Event, Command, ... )
+--------------------------------
 The same as spawn(), only it will invoke a shell. Any parameters are referred as $1, $2, $3 and so on in the command. 
 
 By the way, this is the simple implementation of spawnShell:
-{{{
+
+```Lua
 function spawnShell(agent, command, ...)
     return spawn(agent, "/bin/sh", "-c", command, "/bin/sh", ...)
 end
-}}}
+```
 
-===== terminate(exitcode) =====
+terminate(exitcode)
+-------------------
 Lets Lsyncd terminate with {{{{exitcode}}}}.
 
-==== event =====
+event
+-----
 Variables of the actions are given by the _event_ field. It has following fields.
 
 || event.config         || the configuration as called with sync{}.  ||
@@ -66,12 +72,14 @@ Variables of the actions are given by the _event_ field. It has following fields
 onMove actions have two events as parameter, the origin and the destination of the move.
 
 This example will tattle about all moves within the observed directory tree.
-{{{
+
+```Lua
 tattleMove = {
     onMove = function(oEvent, dEvent)
         log("Normal", "A moved happened from ",oEvent.pathname," to ",dEvent.pathname)
     end,
-}}}
+}
+```
 
 A general tip about writing action function is to keep them short and fast. They are running right within Lsyncd's one and only main thread. If you have to do any more time consuming calculations _spawn{}_ a child process instead. 
 
