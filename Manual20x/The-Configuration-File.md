@@ -1,5 +1,10 @@
 The Configuration File
 ======================
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Invoking-Lsyncd)
+[![Image|align=right|float](Manual20x/next.png)](Layer-4-Config)
+</center>
+
 
 Lsyncd configurations files are valid [http://www.lua.org/ Lua syntax]. It is designed to be simple yet potent. While rich configuration and simplicity are not opposites by themselves some trade-offs are inevitable. Do achieve both goals as far as possible, Lsyncd configuration can be done at different layers. Lower layers add adaptability while the interface becomes a bit more engaging.
 
@@ -80,3 +85,8 @@ Additionally some parameters can be configured, which are inherited by all _Sync
 </td><td> When this amount of delayed events is queued, actions will be spawned, even below the delay timer.
 </td></tr>
 </table>
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Invoking-Lsyncd)
+[![Image|align=right|float](Manual20x/next.png)](Layer-4-Config)
+</center>
