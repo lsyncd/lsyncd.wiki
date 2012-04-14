@@ -1,5 +1,7 @@
 Invoking Lsyncd
 ===============
+[![Image|align=left|float](Manual20x/prev.png)](Compiling-Lsyncd)
+[![Image|align=right|float](Manual20x/next.png)](The-Configuration-File)
 
 As any Unix tool, Lsyncd will print a synopsis of its command line options when called with --help. 
 
@@ -65,3 +67,6 @@ This might easily become too much tough. A particularly useful category might be
 ```shell
 lsyncd -log Exec CONFIGFILE
 ```
+
+[![Image|align=left|float](Manual20x/prev.png)](Compiling-Lsyncd)
+[![Image|align=right|float](Manual20x/next.png)](The-Configuration-File)
