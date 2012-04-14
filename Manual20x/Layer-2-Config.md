@@ -1,5 +1,9 @@
 Layer 2 Config: Advanced onAction
 =================================
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
+[![Image|align=right|float](Manual20x/next.png)](Layer-1-Config)
+</center>
 
 While Layer 4 and 3 feel like normal configuration files, Layer 2 and 1 enter the realm of coding. It is thus supposed you have some coding knowledge when using Layer 2 or 1.
 
@@ -48,7 +52,7 @@ end
 
 terminate(exitcode)
 -------------------
-Lets Lsyncd terminate with {{{{exitcode}}}}.
+Lets Lsyncd terminate with ```exitcode```.
 
 event
 -----
@@ -135,4 +139,9 @@ A general tip about writing action function is to keep them short and fast. They
 
 There can only be one child process associated to a event.
 
-Layer 3 is nothing else than Lsyncd automatically write Layer 2 functions for you on initialization. Start Lsyncd with {{{-log FWrite}}} on a Layer 3 configuration to see what functions it dynamically writes and loads for you. Thus Layer 3 and 2 can also be be mixed at will.
+Layer 3 is nothing else than Lsyncd automatically write Layer 2 functions for you on initialization. Start Lsyncd with ```-log FWrite``` on a Layer 3 configuration to see what functions it dynamically writes and loads for you. Thus Layer 3 and 2 can also be be mixed at will.
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
+[![Image|align=right|float](Manual20x/next.png)](Layer-1-Config)
+</center>
