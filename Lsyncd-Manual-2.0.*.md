@@ -1,4 +1,5 @@
-#summary Manual to Lsyncd Version 2.0
+Manual to Lsyncd Version 2.0.*
+
 = Contents =
 <wiki:toc max_depth="2" />
 
