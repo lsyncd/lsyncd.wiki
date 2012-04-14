@@ -1,1 +1,3 @@
-Welcome to the lsyncd wiki!
+Welcome to the Lsyncd wiki!
+
+[[Manual to Lsyncd 2.0.*]]
