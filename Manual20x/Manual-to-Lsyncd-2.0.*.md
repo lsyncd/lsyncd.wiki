@@ -1,11 +1,10 @@
 Manual to Lsyncd 2.0.*
 ======================
 
-Contents
-========
- * [[What's new in 2.0?]]
- * [[Compiling Lsyncd]]
- * [[Invoking Lsyncd]]
+# Contents
+## [[What's new in 2.0?]]
+## [[Compiling Lsyncd]]
+## [[Invoking Lsyncd]]
 
 The Configuration File
 ======================
