@@ -135,7 +135,7 @@ tattleMove = {
 }
 ```
 
-A general tip about writing action function is to keep them short and fast. They are running right within Lsyncd's one and only main thread. If you have to do any more time consuming calculations _spawn{}_ a child process instead. 
+Action functions have to be short and fast. They are running right within Lsyncd's one and only main thread. If you have to do any more time consuming calculations _spawn{}_ a child process instead. 
 
 There can only be one child process associated to a event.
 
