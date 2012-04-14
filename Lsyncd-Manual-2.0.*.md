@@ -2,7 +2,7 @@ Manual to Lsyncd Version 2.0.*
 
 Contents
 ========
-[TOC]
+[[TOC]]
 
 Introduction
 ============
