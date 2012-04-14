@@ -1,3 +1,6 @@
+Manual to Lsyncd Version 2.0.*
+==============================
+
 Introduction
 ============
 This manual aims to be a full documentation of Lsyncd version 2.0 capabilities and to go into detail about its configuration script interface.
@@ -156,7 +159,8 @@ Additionally some parameters can be configured, which are inherited by all _Sync
 || maxProcesses    || = || NUMBER || Lysncd does not spawn more than these number of processes per sync ||
 
 
-== Layer 4 Configuration: Default Behavior == 
+Layer 4 Configuration: Default Behavior
+=======================================
 
 You can simply choose from a set of default configurations. There are currently two default configurations to choose from: __rsync__ and __rsyncssh__.
 
@@ -182,14 +186,16 @@ The default rsync configuration will aggregate events up to 20 seconds or 1000 s
 You can change the "-lts" part by specifying other {{{rsyncOpts}}}. 'd' or 'r' options are appended to {{{rsyncOpts}}} by default.rsync as needed.
 
 Example:
-{{{
+
+```Lua
 sync{default.rsync, source="/home/user/src/", target="foohost.com:~/trg/", rsyncOpts="-ltus"}
-}}}
+```
 
 Note that the {{{rsyncOpts}}} value must be written as a list of strings if it would contain spaces otherwise, e.g.
-{{{
+
+```Lua
 sync{default.rsync, source="/home/user/src/", target="foohost.com:~/trg/", rsyncOpts={"-ltus", "--numeric-ids", "--bwlimit=10000"} }
-}}}
+```
 
 ==== default.rsyncssh ====
 This configuration differs from standard rsync in that it uses ssh commands to move files or directory locally at the target instead of transferring them over the wire. This configuration does spawn rsync processes like default.ssh but additionally will spawn {{{/usr/bin/ssh HOST mv ORIGIN DESTINATION}} commands. Per default it waits up to 10 seconds and will spawn up to 10 synchronous processes.
@@ -197,11 +203,14 @@ This configuration differs from standard rsync in that it uses ssh commands to m
 Different to default.rsync it does not take an uniform {{{target}}} parameter, but needs {{{host}}} and {{{targetdir}}} separated. Again rsync short options can be changed with {{{rsyncOpts}}}
 
 Example:
-{{{
-sync{default.rsyncssh, source="/home/user/src/", host="foohost.com", targetdir="~/trg/", rsyncOpts="-ltus"}
-}}}
 
-=== Exclusions ===
+```Lua
+sync{default.rsyncssh, source="/home/user/src/", host="foohost.com", targetdir="~/trg/", rsyncOpts="-ltus"}
+```
+
+Exclusions
+----------
+
 Two additional parameters can be specified two sync{}
 || excludeFrom     || = || FILENAME || loads exclusion rules from this file, on rule per line        ||
 || exclude         || = || LIST     || loads exclusion rules from this list of strings      ||
@@ -219,7 +228,7 @@ Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler
 
 In this layer custom configuration can created. This example will use bash commands to keep a local directory in Sync.
 
-{{{
+```Lua
 bash = {
     delay = 5,
 
@@ -235,20 +244,22 @@ bash = {
 
     onStartup = [[if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]],
 }
-}}}
+```
 
 The example explained step by step. Technically any Lsyncd configuration a Lua table with a set of keys filled out. Thus it starts by creating a variable called {{{bash}}} and assigns it a table with = { ... }.
 
-{{{
+```Lua
 bash = {
   ...
 }
-}}}
+```
 
 Now the table is filled with entries. Every entry having a key left of the equal sign and its value right of it. If no delay is specified this means immediate actions for Lsyncd. This example wants to aggregate changes for 5 seconds thus the next entry is:
-{{{
+
+```Lua
     delay = 5,
-}}}
+```
+
 And a comma is needed since to mark the end of an entry.
 
 Actions are specified by the 6 keys: 
