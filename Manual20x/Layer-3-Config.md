@@ -85,10 +85,10 @@ Variable arguments are specified with the caret symbol ^. It has been chosen ove
 Note that variables will always be implicitly quoted in double quotes, so if you want them to be a part of another double-quoted string, you will have to go one layer deeper, e.g. 
 
 ```Lua
-    onCreate   = [[ su user -c "/usr/bin/zip /usr/var/all.zip ^o.sourceName " ]],
+    onCreate   = '[[ su user -c "/usr/bin/zip /usr/var/all.zip ^o.sourceName " ]],
 ```
 
-will expand to {{{ su user -c "/usr/bin/zip /usr/var/all.zip "source"" }}} which is incorrect and will break. You have to rewrite the above statement one layer deeper as 
+will expand to ```su user -c "/usr/bin/zip /usr/var/all.zip "source""``` which is incorrect and will break. You have to rewrite the above statement one layer deeper as 
 
 ```Lua
   onCreate = function(event)
@@ -99,14 +99,41 @@ will expand to {{{ su user -c "/usr/bin/zip /usr/var/all.zip "source"" }}} which
 
 All possible variables:
 
-|| ^source || The absolute path of the observed source directory. ||
-|| ^target || The "target" attribute of the config.               ||
-|| ^path || The relative path of the file or directory to the observed directory. Directories have a slash at the end. ||
-|| ^pathname || The relative path of the file or directory to the observed directory. Directories have no slash at the end. ||
-|| ^sourcePath || The absolute path of the observed source directory and the relative path of the file or directory. This equals the absolute local path of the file or directory. Directories have a slash at the end. ||
-|| ^sourcePathname || Same as ^sourcePath but directories have no slash at the end. ||
-|| ^targetPath || The "target" arrbiuted of the config appended by the relative path of the file or directory. Directories have a slash at the end. ||
-|| ^targetPathname || Same as ^targetPath but directories have no slash at the end. ||
+<table>
+
+ <tr><td> ^source
+</td><td> the absolute path of the observed source directory
+</td></tr>
+
+ <tr><td> ^target
+</td><td> the "target" attribute of the config
+</td></tr>
+
+ <tr><td> ^path
+</td><td> the relative path of the file or directory to the observed directory; directories have a slash at the end.
+</td></tr>
+
+ <tr><td> ^pathname
+</td><td> the relative path of the file or directory to the observed directory; directories have no slash at the end.
+</td></tr>
+
+ <tr><td> ^sourcePath
+</td><td> the absolute path of the observed source directory and the relative path of the file or directory; this equals the absolute local path of the file or directory. Directories have a slash at the end.
+</td></tr>
+
+ <tr><td> ^sourcePathname
+</td><td> same as ^sourcePath, but directories have no slash at the end.
+</td></tr>
+
+ <tr><td> ^targetPath
+</td><td> The "target" attributed of the config appended by the relative path of the file or directory. Directories have a slash at the end.
+</td></tr>
+
+ <tr><td> ^targetPathname
+</td><td> same as ^targetPath, but directories have no slash at the end.
+</td></tr>
+
+</table>
 
 For ```onMoves``` a _o._ and or _d._ can be prepended to path, pathname, sourcePath sourcePathname, targetPath and targetPathname to specify the move origin or destination. Without neither the variables refers to the move origin. 
 
