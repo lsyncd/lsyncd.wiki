@@ -1,5 +1,10 @@
 What's new in 2.0?
 ==================
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Examples)
+[![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
+</center>
+
   * Lsyncd 2.x allows you to specify different actions for different kind of events. Particularly moves can now be implemented to be moved locally at the target instead of hitherto deletion of the origin and retransfer of the destination.
 
   * Multiple events on one file or directory are still collapsed as in Lsyncd 1.33+. But Lsyncd 2 tracks the kind of event and collapses events logically. E.g. A _Create_ and a _Modify_ will be collapsed in a _Create_; a _Modify_ and a _Delete_ into a _Delete_; etc.
@@ -25,3 +30,9 @@ What's new in 2.0?
   * The new setting "statusfile" will instruct Lsyncd to periodically write a report of its status in this file. E.g. amount of directories being watched, events in queue, actions in process etc.
 
   * A good part of the Lsyncd daemon itself is now coded in Lua. 
+
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Examples)
+[![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
+</center>
