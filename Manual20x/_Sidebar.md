@@ -5,3 +5,4 @@
  + [What's new in 2.0?](Whats new in 2.0)
  + [[Compiling Lsyncd]]
  + [[Invoking Lsyncd]]
+ + [[The Configuration File]]
