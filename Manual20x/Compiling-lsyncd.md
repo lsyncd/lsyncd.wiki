@@ -11,4 +11,6 @@ sudo make install
 
 When you grabbed the source directly from subversion run ```./autogen.sh``` first.
 
-<div stlye="float:right">Right</div><div style="float:left">Left</div>
+<div stlye="float:right">Right</div>
+
+<div style="float:left">Left</div>
