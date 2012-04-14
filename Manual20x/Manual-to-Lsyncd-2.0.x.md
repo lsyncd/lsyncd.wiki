@@ -3,8 +3,6 @@ Manual to Lsyncd 2.0.*
 
 Contents
 --------
-
-* **[What's new in 2.0?](Whats new in 2.0)**
 * **[[Compiling Lsyncd]]**
 * **[[Invoking Lsyncd]]**
 * **[[The Configuration File]]**
@@ -13,4 +11,5 @@ Contents
 * **[Layer 2 Config: Advanced onAction](Layer 2 Config)**
 * **[Layer 1 Config: Inles](Layer 1 Config)**
 * **[[Examples]]**
-* **[Appendix: Developer Manual](Dev Manual)**
+* **[Appendix 1: What's new in 2.0?](Whats new in 2.0)**
+* **[Appendix 2: Developer Manual](Dev Manual)**
