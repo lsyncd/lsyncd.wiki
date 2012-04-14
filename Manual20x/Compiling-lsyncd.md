@@ -11,4 +11,4 @@ sudo make install
 
 When you grabbed the source directly from subversion run ```./autogen.sh``` first.
 
-[![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.0.x)[![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.0.x) [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
