@@ -1,6 +1,9 @@
 Layer 4 Config: Default Behavior
 ================================
-
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
+[![Image|align=right|float](Manual20x/next.png)](Layer-3-Config)
+</center>
 You can simply choose from a set of default configurations. There are currently two default configurations to choose from: __rsync__ and __rsyncssh__.
 
 To sync a local directory using default rsync behavior just add this to a config file:
@@ -108,3 +111,9 @@ Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler
  * ? matches any character that is not a slash.
  * ```*``` matches zero or more characters that are not a slash
  * ```**``` matches zero or more characters, this can be slashes.
+
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
+[![Image|align=right|float](Manual20x/next.png)](Layer-3-Config)
+</center>
