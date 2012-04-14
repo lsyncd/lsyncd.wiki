@@ -6,3 +6,5 @@
  + [[Compiling Lsyncd]]
  + [[Invoking Lsyncd]]
  + [[The Configuration File]]
+ + [Layer 4 Configuration: Default Behavior](Layer 4 Configuration)
+ + [Layer 3 Configuration: Simple onAction Commands](Layer 3 Configuration)
