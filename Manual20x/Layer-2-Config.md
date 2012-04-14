@@ -14,7 +14,8 @@ autopdf = {
         if string.ends(event.pathname, ".ps") then
             spawn(event, "/usr/bin/ps2pdf", event.sourcePath)
         end
-    end,
+    end
+}
 ```
 
 The function can take any valid Lua code. 
