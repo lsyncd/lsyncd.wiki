@@ -1,6 +1,4 @@
-**Manual to Lsyncd 2.0.***
-
-**[Contents](Manual to Lsyncd 2.0.x)**
+**Manual to Lsyncd 2.0.*** **[Contents](Manual to Lsyncd 2.0.x)**
 
  + [[Compiling Lsyncd]]
  + [[Invoking Lsyncd]]
