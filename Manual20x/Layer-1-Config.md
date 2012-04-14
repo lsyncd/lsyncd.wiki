@@ -1,10 +1,11 @@
 Layer 1 Config: Inlets
 ======================
 
-Layer 2 allows you to create one process per one event. However, as with default rsync behavior you might want to call one process for several events. This can be done with inlets. When any event becomes ready Lsyncd calls the {{{action}}} entry with {{{inlet}}} as parameter. The {{{inlet}}} can be used to grab ready single events or event lists.
+Layer 2 allows you to create one process per one event. However, as with default rsync behavior you might want to call one process for several events. This can be done with inlets. When any event becomes ready Lsyncd calls the ```action``` entry with ```inlet``` as parameter. The ```inlet``` can be used to grab ready single events or event lists.
 
 For example this is the action used by default.rsync:
-{{{
+
+```Lua
 action = function(inlet)
    local elist = inlet.getEvents()
    local config = inlet.getConfig()
@@ -17,7 +18,7 @@ action = function(inlet)
        "--include-from=-",
        "--exclude=*",
        config.source, config.target)
-}}}
+```
 
 Inlet functions are:
 || inlet.getEvent()  || Retrieves the next {{{event}}} as in Layer 2 configuration. Multiple calls to getEvent() will return the same event unless it has spawn{}ed an action. ||
@@ -38,7 +39,7 @@ Take care calling getEvents() and its function since depending on the amount of 
 
 Layer 2 functions is nothing else than following layer 1 action loaded by the default if the user script did not provide one itself.
 
-{{{
+```Lua
 -----
 -- Default action calls user scripts on**** functions.
 --
@@ -56,13 +57,13 @@ action = function(inlet)
         inlet.discardEvent(event)
     end 
 end,
-}}}
+```
 
 Lsyncd will automatically split Move events into Create and Delete events if no "onMove" field is found in the config. When handling moves in layer 1 {{{action}}} function, simply set "onMove" to be "true". 
 
 Other than {{{action}}} Lsyncd calls {{{init}}} for each sync{} on initialization. This is the default init function which is loaded if the user script does not have one. It provides the onStartup() functionality for layer 2 and 3.
 
-{{{
+```Lua
 -----
 -- called on (re)initalizing of lsyncd.
 --
@@ -79,11 +80,11 @@ init = function(inlet)
         end 
     end 
 end,
-}}}
+```
 
 As another example this is the init of {{{default.rsync}}}. As specialty it changes the configuration in that it adds a slash to target if not there already.
 
-{{{
+```Lua
 -----
 -- Spawns the recursive startup sync
 -- 
@@ -101,13 +102,13 @@ init = function(inlet)
         config.source, 
         config.target)
 end,
-}}}
+```
 
 When child processes are finished and their zombie processes are collected, Lsyncd calls the function of the {{{collect}}} entry. When collect return "again" the status of the agent (an event or an event list) will be set on "wait" again, and will become ready in {{{delay}}} seconds (or 1 second if smaller).
 
 The default collect function looks in the exitcodes[] table for an entry of the exit code. Otherwise most of the unfortunately longer code below does nothing but making nice log message.
 
-{{{
+```Lua
 -----
 -- Called when collecting a finished child process
 --
@@ -152,4 +153,4 @@ collect = function(agent, exitcode)
 	end
 	return rc
 end,
-}}}
+```
