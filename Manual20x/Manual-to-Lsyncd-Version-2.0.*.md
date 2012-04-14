@@ -5,20 +5,9 @@ This manual aims to be a full documentation of Lsyncd version 2.0 capabilities a
 
 Contents
 ========
-[[What's new in 2.0?]]
+ * [[What's new in 2.0?]]
+ * [[Compiling Lsyncd]]
 
-Compiling Lsyncd
-================
-
-Building Lsyncd is a straight forward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
-
-```shell
-./configure
-make
-sudo make install
-```
-
-When you grabbed the source directly from subversion run ```./autogen.sh``` first.
 
 Invoking Lsyncd
 ===============
