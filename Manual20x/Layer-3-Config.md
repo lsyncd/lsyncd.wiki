@@ -1,5 +1,9 @@
 Layer 3 Config: Simple onAction Commands
 ========================================
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
+[![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
+</center>
 
 In this layer custom configurations can created. This example will use bash commands to keep a local directory in Sync.
 
@@ -104,3 +108,9 @@ The keys specify the exitcode the string the action.
 || "again" || respawns the action after {{delay}} seconds, or 1 second if delay is immediate ||
 || "die"  || lets Lsyncd terminate. ||
 All other values let Lsyncd continue normally.
+
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
+[![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
+</center>
