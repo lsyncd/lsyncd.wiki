@@ -1,5 +1,5 @@
-Layer 4 Configuration: Default Behavior
-=======================================
+Layer 4 Config: Default Behavior
+================================
 
 You can simply choose from a set of default configurations. There are currently two default configurations to choose from: __rsync__ and __rsyncssh__.
 
