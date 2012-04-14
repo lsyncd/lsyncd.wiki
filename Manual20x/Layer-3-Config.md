@@ -19,7 +19,7 @@ bash = {
 }
 ```
 
-The example explained step by step. Technically any Lsyncd configuration a Lua table with a set of keys filled out. Thus it starts by creating a variable called {{{bash}}} and assigns it a table with = { ... }.
+The example explained step by step. Technically any Lsyncd configuration a Lua table with a set of keys filled out. Thus it starts by creating a variable called ```bash``` and assigns it a table with = { ... }.
 
 ```Lua
 bash = {
@@ -37,41 +37,64 @@ And a comma is needed since to mark the end of an entry.
 
 Actions are specified by the 6 keys: 
 
-|| {{{onAttrib}}}  || called when only attributes changed              ||
-|| {{{onCreate}}}  || called on a new file or directory                ||
-|| {{{onModify}}}  || called when a file has changed                   ||
-|| {{{onDelete}}}  || called when a file or directory has been deleted ||
-|| {{{onMove}}}    || called when a file or directory has been moved within the observed directory tree ||
-|| {{{onStartup}}} || called on the start of Lsyncd.                   ||
+<table>
 
-When there is no {{{onMove}}} or the move goes into or out of the observed directory tree, it is split into a {{{onDelete}}} of the move origin and a {{{onCreate}}} of the move destination. That is if either is within the observer directory tree.
+ <tr><td> ```onAttrib```
+</td><td> called when only attributes changed
+</td></tr>
 
-{{{onStartup}}} will always block all other actions for this _Sync_ until completed, regardless how big {{{maxProcesses}}} is.
+ <tr><td> ```onCreate```
+</td><td> called on a new file or directory
+</td></tr>
 
-The action to be taken is specified as a Lua String. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or [[TEXT]] as used in {{onStartup}} in the example above. 
+ <tr><td> ```onModify```
+</td><td> called when a file has changed
+</td></tr>
+
+ <tr><td> ```onDelete```
+</td><td> called when a file or directory has been deleted
+</td></tr>
+
+ <tr><td> ```onMove```
+</td><td> called when a file or directory has been moved within the observed directory tree
+</td></tr>
+
+ <tr><td> ```onStartup```
+</td><td> called on the start of Lsyncd
+</td></tr>
+
+</table>
+
+When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into a ```onDelete``` of the move origin and a ```onCreate``` of the move destination. That is if either is within the observer directory tree.
+
+```onStartup``` will always block all other actions for this _Sync_ until completed, regardless how big ```maxProcesses``` is.
+
+The action to be taken is specified as a Lua String. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or [[TEXT]] as used in ```onStartup``` in the example above. 
 
 Any action starting with a "/" results in the binary starting at the beginning directly being called by Lsyncd. For example
-{{{
+
+```Lua
    onCreate = "/usr/bin/zip /usr/var/all.zip ^sourceName"
    onModify = "/usr/bin/zip /usr/var/all.zip ^sourceName"
-}}}
+```
+
 will add any newly created and modified files to /usr/var/all.zip using absolute path names. Any action not starting with a "/" will result in Lsyncd spawning a shell to execute the action as command. For example see above.
 
 Variable arguments are specified with the caret symbol ^. It has been chosen over $ or other symbols to be less conflicting with standard shell conventions. 
 
 Note that variables will always be implicitly quoted in double quotes, so if you want them to be a part of another double-quoted string, you will have to go one layer deeper, e.g. 
 
-{{{
+```Lua
     onCreate   = [[ su user -c "/usr/bin/zip /usr/var/all.zip ^o.sourceName " ]],
-}}}
+```
 
 will expand to {{{ su user -c "/usr/bin/zip /usr/var/all.zip "source"" }}} which is incorrect and will break. You have to rewrite the above statement one layer deeper as 
 
-{{{
+```Lua
   onCreate = function(event)
     spawnShell([[ su user -c "/usr/bin/zip /usr/var/all.zip \"$1\"" ]], event.sourceName)
   end
-}}}
+```
 
 
 All possible variables:
@@ -85,12 +108,12 @@ All possible variables:
 || ^targetPath || The "target" arrbiuted of the config appended by the relative path of the file or directory. Directories have a slash at the end. ||
 || ^targetPathname || Same as ^targetPath but directories have no slash at the end. ||
 
-For {{{onMoves}}} a _o._ and or _d._ can be prepended to path, pathname, sourcePath sourcePathname, targetPath and targetPathname to specify the move origin or destination. Without neither the variables refers to the move origin. 
+For ```onMoves``` a _o._ and or _d._ can be prepended to path, pathname, sourcePath sourcePathname, targetPath and targetPathname to specify the move origin or destination. Without neither the variables refers to the move origin. 
 
 From the example above, it moves the file or directory in the target directory.
-{{{
+```
     onMove   = "mv ^o.targetPathname ^d.targetPathname",
-}}}
+```
 
 
 A few words on the startup of the example. It looks a little more complicated, but it is just some bash scripting, nothing Lsyncd specific. It simply does a recursive copy of the source to the target, but first tests if there is anything in the source file. Otherwise the command returns a non-zero error code.
