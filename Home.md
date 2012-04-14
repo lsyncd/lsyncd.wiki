@@ -1,2 +1,1 @@
---> [[Manual to Lsyncd 2.0.*]]
-
+--> [Manual to Lsyncd 2.0.*](Manual to Lsyncd 2.0.x)
