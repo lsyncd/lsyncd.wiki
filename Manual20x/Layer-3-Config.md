@@ -1,4 +1,4 @@
-== Layer 3 Configuration: Simple onAction Commands == 
+== Layer 3 Config: Simple onAction Commands == 
 
 In this layer custom configuration can created. This example will use bash commands to keep a local directory in Sync.
 
