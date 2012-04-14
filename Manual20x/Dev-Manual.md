@@ -1,6 +1,10 @@
 Developer Manual
 ================
-Lsyncd 2.1+: (any future versions)
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Whats-New-In-2.0)
+</center>
+
+RoadMap Lsyncd 2.1+: (any future versions)
  * Optimization of the _Delay_ construct. Lsyncd goes a few times linearly through its delay FIFO where it would not have to. Code it as Queue and use pathnames as hash tables to quickly find blocks.
  * support for includes, currently only masks for excludes are supported.
 
@@ -45,3 +49,8 @@ Lua has been chosen for Lsyncd 2 much out of the same reasons why C was chosen f
 The move from a pure C implementation as in Lsyncd 1.x to using Lua was motivated by enhancing the configuration file format. XML was starting to get clunky for the requirements of Lsyncd. When used Lua bindings already for config file parsing, there was little reason not to move large parts of Lsyncd internal logic into Lua as well. With its garbage collector memory management became much easier, and with its highly optimized tables as dictionaries some things even become faster, as Lsyncd 1.x linearly traversed a lot of lists, while Lsyncd 2 uses Lua tables as hash tables everywhere. 
 
 Lua was chosen over other script languages not because I think Lua is the greatest thing on earth - like many coders think about their favorite language. But because it is considered to be a appropriate tool for this task. Many coders like [X] so much, they want to do everything with it, also because after a while they know [X] very well, and are of course faster in solving an issue than learning [Y]. I on the other hand didn't know Lua before Lsyncd 2 at all, and decided explicitly for it out of pragmatic reasons. First it is said have originated out of the need for configuration files for C applications. Much the use case Lsyncd needs. So the C interface is handy and fast. Since Lsyncd has its parts close to the system still coded in C this interfacing makes things easier. Lua is very fast. Without affronting other script languages one can say it is at least in the top tier regarding speed. It may be the fastest scripting language there is, but this statement might raise debates. But not without reason it got quite some attention from the gaming industry. It gets even faster with LuaJIT and it gets into the range of JavaJIT (which is a compiled and not a script language). Lua has also a very slim standard library, while this is a stopper for people just wanting to quickly write some script this plays into the hands of Lsyncd. It comes with little requirements on the machine to be installed and Lsyncd comes with its own custom core functionally anyway. And although the Lua syntax looks a bit dirty at first - like implicit on the fly creation of globals - with a little configuration this can be banned. Like Lsyncd does in normal operation modes. 
+
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Whats-New-In-2.0)
+</center>
