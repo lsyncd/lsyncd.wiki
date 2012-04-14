@@ -39,27 +39,27 @@ Actions are specified by the 6 keys:
 
 <table>
 
- <tr><td> ```onAttrib```
+ <tr><td> onAttrib
 </td><td> called when only attributes changed
 </td></tr>
 
- <tr><td> ```onCreate```
+ <tr><td> onCreate
 </td><td> called on a new file or directory
 </td></tr>
 
- <tr><td> ```onModify```
+ <tr><td> onModify
 </td><td> called when a file has changed
 </td></tr>
 
- <tr><td> ```onDelete```
+ <tr><td> onDelete
 </td><td> called when a file or directory has been deleted
 </td></tr>
 
- <tr><td> ```onMove```
+ <tr><td> onMove
 </td><td> called when a file or directory has been moved within the observed directory tree
 </td></tr>
 
- <tr><td> ```onStartup```
+ <tr><td> onStartup
 </td><td> called on the start of Lsyncd
 </td></tr>
 
