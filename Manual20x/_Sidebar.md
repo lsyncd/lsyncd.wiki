@@ -4,3 +4,4 @@
 
  + [[What's new in 2.0?]]
  + [[Compiling Lsyncd]]
+ + [[Invoking Lsyncd]]
