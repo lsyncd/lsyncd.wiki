@@ -11,4 +11,4 @@ sudo make install
 
 When you grabbed the source directly from subversion run ```./autogen.sh``` first.
 
-[[Prev.png|align=right|float|]] [[Next.png|align=right|float]]
+[[prev.png|align=left|float|]] [[next.png|align=right|float]]
