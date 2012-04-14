@@ -15,7 +15,7 @@ autopdf = {
             spawn(event, "/usr/bin/ps2pdf", event.sourcePath)
         end
     end,
-}}}
+```
 
 The function can take any valid Lua code. 
 
@@ -53,9 +53,22 @@ event
 -----
 Variables of the actions are given by the _event_ field. It has following fields.
 
-|| event.config         || the configuration as called with sync{}.  ||
-|| event.inlet          || see layer 1 about inlets                  ||
-|| event.etype          || the event type. Can be 'ATTRIB', 'CREATE', 'MODIFY', 'DELETE', 'MOVE' ||
+<table>
+
+<tr><td>    event.config
+</td><td>   the configuration as called with sync{}. 
+</td></tr>
+
+<tr><td>    event.inlet
+</td><td>   see [layer 1](Layer 1 Config) about inlets
+</td></tr>
+
+<tr><td>    event.etype
+</td><td>   the event type. Can be 'ATTRIB', 'CREATE', 'MODIFY', 'DELETE', 'MOVE'
+</td></tr>
+
+</table>
+
 || event.status         || the status of the event. 'wait' when it is ready to be spawned and 'active' if there is a process running associated with this event ||
 || event.isdir          || true if the event relates to a directory ||
 || event.name           || the filename. directories end with a slash ||
