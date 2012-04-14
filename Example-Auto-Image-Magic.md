@@ -1,7 +1,7 @@
 Example: Auto Image Magic
 =========================
 
-This is a layer 1 script to make a special "magic" directory in which image files will be converted automatically therein.
+This [example](Examples) is a layer 1 script to make a special "magic" directory in which image files will be converted automatically therein.
 
 The full script:
 
