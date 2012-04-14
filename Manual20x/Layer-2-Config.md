@@ -1,5 +1,5 @@
-Layer 2 Configuration: Advanced onAction
-========================================
+Layer 2 Config: Advanced onAction
+=================================
 
 While Layer 4 and 3 feel like normal configuration files, Layer 2 and 1 enter the realm of coding. It is thus supposed you have some coding knowledge when using Layer 2 or 1.
 
@@ -124,7 +124,8 @@ This example will tattle about all moves within the observed directory tree.
 ```Lua
 tattleMove = {
     onMove = function(oEvent, dEvent)
-        log("Normal", "A moved happened from ",oEvent.pathname," to ",dEvent.pathname)
+        log("Normal", "A moved happened from ",
+            oEvent.pathname, " to ",  dEvent.pathname)
     end,
 }
 ```
