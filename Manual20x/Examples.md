@@ -17,7 +17,7 @@ Layer 2 Examples
 
 Layer 1 Examples
 ----------------
- * ExampleAutoImageMagic Creates a "magic" directory in which all images placed into will be converted to other file formats
+ * [[Example Auto Image Magic]]: Creates a "magic" directory in which all images placed into will be converted to other file formats
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-1-Config)
