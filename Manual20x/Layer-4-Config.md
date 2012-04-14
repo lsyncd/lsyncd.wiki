@@ -13,9 +13,9 @@ sync {
 }
 ```
 
-The order of the arguments is of no importance. If target is a local directory, take care it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. {{{source}}} is an universal parameters that has must be given for every sync. All other {{{sync}}} parameters can differ depending on the behavior selected. Universally optional you can override the default or settings values {{{maxDelays}}} or ```maxProcesses``` per _Sync_. 
+The order of the arguments is of no importance. If target is a local directory, take care it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is an universal parameters that has must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Universally optional you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
 
-One can also skip the initial rsync process by overriding the default {{{init}}} function with false:
+One can also skip the initial rsync process by overriding the default ```init``` function with false:
 
 ```Lua
 sync {
@@ -38,7 +38,7 @@ The default rsync configuration will aggregate events up to 20 seconds or 1000 s
 /usr/bin/rsync -ltsd --delete --include-from=- --exclude=* SOURCE TARGET
 ```
 
-You can change the "-lts" part by specifying other {{{rsyncOpts}}}. 'd' or 'r' options are appended to {{{rsyncOpts}}} by default.rsync as needed.
+You can change the "-lts" part by specifying other ```rsyncOpts```. 'd' or 'r' options are appended to ```rsyncOpts``` by default.rsync as needed.
 
 Example:
 
@@ -97,6 +97,8 @@ Two additional parameters can be specified to sync{}:
 </td><td> LIST
 </td><td> loads exclusion rules from this list of strings
 </td></tr>
+
+</table>
 
 Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler. Lsyncd supports this features:
 
