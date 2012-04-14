@@ -63,9 +63,20 @@ Valid keys for settings are:
 </td><td> (Lsyncd >= 2.0.5) Specifies on inotify systems what kind of changes to listen to. Can be "Modify", "CloseWrite" (default) or "CloseWrite or Modify".
 </td></tr>
 
+ <tr><td> maxProcesses
+</td><td> =
+</td><td> NUMBER
+</td><td> Lysncd will not spawn more than these number of processes. This ammounts across all sync{}s.
+</td></tr>
+
 </table>
 
 Additionally some parameters can be configured, which are inherited by all _Syncs_ (see Layer 3)
 
-|| maxDelays       || = || NUMBER || When this amount of delayed events is queued, actions will be spawned, even below the delay timer. ||
-|| maxProcesses    || = || NUMBER || Lysncd does not spawn more than these number of processes per sync ||
+<table>
+ <tr><td> maxDelays
+</td><td> =
+</td><td> NUMBER
+</td><td> When this amount of delayed events is queued, actions will be spawned, even below the delay timer.
+</td></tr>
+</table>
