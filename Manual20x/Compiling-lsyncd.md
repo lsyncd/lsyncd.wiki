@@ -11,4 +11,4 @@ sudo make install
 
 When you grabbed the source directly from subversion run ```./autogen.sh``` first.
 
-<div style="float: right">Next</div>Prev
+![Right](Next)Prev
