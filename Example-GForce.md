@@ -1,7 +1,7 @@
 Example GForce
 ==============
 
-A Layer 3 example that forces a directorytree to be read/writeable by a group.
+A Layer 3 [example](Examples) that forces a directorytree to be read/writeable by a group.
 
 ```Lua
 -----
