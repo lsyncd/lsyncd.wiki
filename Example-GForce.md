@@ -37,7 +37,7 @@ command =
 -- checks if the group is the one enforced and sets them if not 
 '[[
 perm=`stat -c %A ^sourcePathname`
-if test `stat -c %G ^sourcePathname` != ]]..fgroup..[[; then
+if test `stat -c %G ^sourcePathname` != ]]..fgroup..'[[; then
         /bin/chgrp ]]..fgroup..'[[ ^sourcePathname || /bin/true; 
 fi 
 ]] ..
@@ -68,7 +68,7 @@ fi
 -- 
 startup = 
 '[[#
-/bin/chgrp -R ]]..fgroup..[[ ^source || /bin/true &&
+/bin/chgrp -R ]]..fgroup..'[[ ^source || /bin/true &&
 /bin/chmod -R g+rw ^source || /bin/true &&
 /usr/bin/find ^source -type d | xargs chmod g+x 
 ]]
