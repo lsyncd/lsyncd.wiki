@@ -118,15 +118,15 @@ From the example above, it moves the file or directory in the target directory.
 
 A few words on the startup of the example. It looks a little more complicated, but it is just some bash scripting, nothing Lsyncd specific. It simply does a recursive copy of the source to the target, but first tests if there is anything in the source file. Otherwise the command returns a non-zero error code.
 
-{{{
-    onStartup = [[if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]],
-}}}
+```Lua
+    onStartup = '[[if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]],
+```
 
 By default Lsyncd ignores all exitcodes except onStartup which must result a 0 for it to continue. You can change this behavior by adding a {{{exitcodes}}} table.
 
-{{{
+```Lua
     exitcodes = {[1] = "again", [2] = "die"}
-}}}
+```
 The keys specify the exitcode the string the action. 
 || "again" || respawns the action after {{delay}} seconds, or 1 second if delay is immediate ||
 || "die"  || lets Lsyncd terminate. ||
