@@ -92,7 +92,7 @@ will expand to ```su user -c "/usr/bin/zip /usr/var/all.zip "source""``` which i
 
 ```Lua
   onCreate = function(event)
-    spawnShell([[ su user -c "/usr/bin/zip /usr/var/all.zip \"$1\"" ]], event.sourceName)
+    spawnShell('[[ su user -c "/usr/bin/zip /usr/var/all.zip \"$1\"" ]], event.sourceName)
   end
 ```
 
