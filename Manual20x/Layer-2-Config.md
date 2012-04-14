@@ -67,20 +67,55 @@ Variables of the actions are given by the _event_ field. It has following fields
 </td><td>   the event type. Can be 'ATTRIB', 'CREATE', 'MODIFY', 'DELETE', 'MOVE'
 </td></tr>
 
-</table>
+<tr><td>    event.status
+</td><td>   the status of the event. 'wait' when it is ready to be spawned and 'active' if there is a process running associated with this event
+</td></tr>
 
-|| event.status         || the status of the event. 'wait' when it is ready to be spawned and 'active' if there is a process running associated with this event ||
-|| event.isdir          || true if the event relates to a directory ||
-|| event.name           || the filename. directories end with a slash ||
-|| event.basename       || the filename. directories do not end with a slash ||
-|| event.path           || see ^path of layer 2 ||
-|| event.pathname       || see ^pathname of layer 2 ||
-|| event.source         || see ^source of layer 2 ||
-|| event.sourcePath     || see ^sourcePath of layer 2 ||
-|| event.sourcePathname || see ^sourcePathname of layer 2 ||
-|| event.target         || see ^target of layer 2 ||
-|| event.targetPath     || see ^targetPath of layer 2 ||
-|| event.targetPathname || see ^targetPathname of layer 2 ||
+<tr><td>    event.isdir
+</td><td>   true if the event relates to a directory
+</td></tr>
+
+<tr><td>    event.name
+</td><td>   the filename, directories end with a slash
+</td></tr>
+
+<tr><td>    event.basename
+</td><td>   the filename, directories do not end with a slash
+</td></tr>
+
+<tr><td>    event.path
+</td><td>   see ^path of layer 2
+</td></tr>
+
+<tr><td>    event.pathname
+</td><td>   see ^pathname of layer 2
+</td></tr>
+
+<tr><td>    event.source
+</td><td>   see ^source of layer 2
+</td></tr>
+
+<tr><td>    event.sourcePath
+</td><td>   see ^sourcePath of layer 2
+</td></tr>
+
+<tr><td>    event.sourcePathname
+</td><td>   see ^sourcePathname of layer 2
+</td></tr>
+
+<tr><td>    event.target
+</td><td>   see ^target of layer 2
+</td></tr>
+
+<tr><td>    event.targetPath
+</td><td>   see ^targetPath of layer 2
+</td></tr>
+
+<tr><td>    event.targetPathname
+</td><td>   see ^targetPathname of layer 2
+</td></tr>
+
+</table>
 
 onMove actions have two events as parameter, the origin and the destination of the move.
 
