@@ -1,6 +1,7 @@
-== Layer 3 Config: Simple onAction Commands == 
+Layer 3 Config: Simple onAction Commands
+========================================
 
-In this layer custom configuration can created. This example will use bash commands to keep a local directory in Sync.
+In this layer custom configurations can created. This example will use bash commands to keep a local directory in Sync.
 
 ```Lua
 bash = {
