@@ -155,8 +155,19 @@ By default Lsyncd ignores all exitcodes except onStartup which must result a 0 f
     exitcodes = {[1] = "again", [2] = "die"}
 ```
 The keys specify the exitcode the string the action. 
-|| "again" || respawns the action after {{delay}} seconds, or 1 second if delay is immediate ||
-|| "die"  || lets Lsyncd terminate. ||
+
+<table>
+
+ <tr><td> again
+</td><td> respawns the action after {{delay}} seconds, or 1 second if delay is immediate
+</td></tr>
+
+ <tr><td> die
+</td><td> lets Lsyncd terminate.
+</td></tr>
+
+</table>
+
 All other values let Lsyncd continue normally.
 
 
