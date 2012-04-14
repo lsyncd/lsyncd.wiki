@@ -11,6 +11,6 @@
  + [Layer 1 Config: Inles](Layer 1 Config)
  + [[Examples]]
 
-##Appendix
+##Appendices
  + [What's new in 2.0?](Whats new in 2.0)
- + [Appendix: Developer Manual](Dev Manual)
+ + [Developer Manual](Dev Manual)
