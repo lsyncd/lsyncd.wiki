@@ -5,10 +5,9 @@ Lsyncd configurations files are valid [http://www.lua.org/ Lua syntax]. It is de
 
 Settings
 --------
+For scripts of all layers, with the global variable ```settings``` daemon-wide configurations can be specified. Every settings has to have a key and value. 
 
-For scripts of all layers, with the global variable {{{settings}}} daemon-wide configurations can be specified. Every settings has to have a key and value. 
-
-For example following code will instruct Lsyncd to log into {{{/tmp/lsyncd.log}}}, periodically update the file {{{/tmp/lsyncd.status}}} with its status and to not detach as a daemon.
+For example following code will instruct Lsyncd to log into ```/tmp/lsyncd.log```, periodically update the file ```/tmp/lsyncd.status``` with its status and to not detach as a daemon.
 
 ```Lua
 settings = {
@@ -19,14 +18,54 @@ settings = {
 ```
 
 Valid keys for settings are:
-|| logfile         || = || FILENAME || logs into this file                         ||
-|| nodaemon        || = || true     || does not detach                             ||
-|| statusFile      || = || FILENAME || periodically writes a status report to file ||
-|| statusInterval || = || NUMBER   || writes the status file at shortest every Number seconds ||
-|| logfacility || = || STRING   || syslog facility, default "user" ||
-|| logident || = || STRING   || syslog identification (tag), default "lsyncd" ||
-|| inotifyMode || = || STRING || (Lsyncd >= 2.0.5) Specifies on inotify systems what kind of changes to listen to. Can be "Modify", "CloseWrite" (default) or "CloseWrite or Modify". ||
+
+<table>
+
+ <tr><td> logfile
+</td><td> =
+</td><td> FILENAME
+</td><td> logs into this file
+</td></tr>
+
+ <tr><td> nodaemon
+</td><td> =
+</td><td> true
+</td><td> does not detach
+</td></tr>
+
+ <tr><td> statusFile
+</td><td> =
+</td><td> FILENAME
+</td><td> periodically writes a status report to file
+</td></tr>
+
+ <tr><td> statusInterval
+</td><td> =
+</td><td> NUMBER
+</td><td> writes the status file at shortest every Number seconds
+</td></tr>
+
+ <tr><td> logfacility
+</td><td> =
+</td><td> STRING
+</td><td> syslog facility, default "user"
+</td></tr>
+
+ <tr><td> logident
+</td><td> =
+</td><td> STRING
+</td><td> syslog identification (tag), default "lsyncd"
+</td></tr>
+
+ <tr><td> inotifyMode
+</td><td> =
+</td><td> STRING
+</td><td> (Lsyncd >= 2.0.5) Specifies on inotify systems what kind of changes to listen to. Can be "Modify", "CloseWrite" (default) or "CloseWrite or Modify".
+</td></tr>
+
+</table>
 
 Additionally some parameters can be configured, which are inherited by all _Syncs_ (see Layer 3)
+
 || maxDelays       || = || NUMBER || When this amount of delayed events is queued, actions will be spawned, even below the delay timer. ||
 || maxProcesses    || = || NUMBER || Lysncd does not spawn more than these number of processes per sync ||
