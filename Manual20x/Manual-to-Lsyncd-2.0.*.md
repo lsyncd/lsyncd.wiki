@@ -1,8 +1,6 @@
 Manual to Lsyncd 2.0.*
 ======================
 
-This manual aims to be a full documentation of Lsyncd version 2.0 capabilities and to go into detail about its configuration script interface.
-
 Contents
 ========
  * [[What's new in 2.0?]]
