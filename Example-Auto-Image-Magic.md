@@ -6,7 +6,7 @@ This [example](Examples) is a layer 1 script to make a special "magic" directory
 The full script:
 
 ```Lua
-local formats = { jpg=true, gif=true, png=true,  }
+local formats = { jpg = true, gif = true, png = true }
 
 convert = {
 	delay = 0,
@@ -162,7 +162,8 @@ Looks the extension up in the formats table. This can be done, since formats are
 
 
 Following actions will done on "Create" and "Modify" events.
-```
+
+```Lua
 		-- autoconvert on create and modify
 		if event.etype == "Create" or event.etype == "Modify" then
 ```
@@ -172,7 +173,7 @@ This script builds a bash command using a string.
 ```Lua
 			-- builds one bash command
 			local cmd = ""
-```Lua
+```
 
 It iterates for all image formats and excludes the one which is the source image.
 
