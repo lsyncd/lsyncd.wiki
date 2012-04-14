@@ -1,5 +1,9 @@
 Examples
 ========
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-1-Config)
+[![Image|align=right|float](Manual20x/next.png)](Whats-new-in-2.0)
+</center>
 
 Layer 4 Examples
 ----------------
@@ -14,3 +18,8 @@ Layer 2 Examples
 Layer 1 Examples
 ----------------
  * ExampleAutoImageMagic Creates a "magic" directory in which all images placed into will be converted to other file formats
+
+<center>
+[![Image|align=left|float](Manual20x/prev.png)](Layer-1-Config)
+[![Image|align=right|float](Manual20x/next.png)](Whats-new-in-2.0)
+</center>
