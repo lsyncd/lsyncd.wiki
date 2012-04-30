@@ -6,7 +6,7 @@
  + [Layer 4 Config: Default Behavior](Layer 4 Config)
  + [Layer 3 Config: Simple onAction](Layer 3 Config)
  + [Layer 2 Config: Advanced onAction](Layer 2 Config)
- + [Layer 1 Config: Inles](Layer 1 Config)
+ + [Layer 1 Config: Inlets](Layer 1 Config)
  + [[Examples]]
 
 ##Appendices
