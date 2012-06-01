@@ -5,7 +5,7 @@ Layer 3 Config: Simple onAction
 [![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
 </center>
 
-In this layer custom configurations can created. This example will use bash commands to keep a local directory in Sync.
+In this layer, custom configurations can be created. This example will use bash commands to keep a local directory in sync.
 
 ```Lua
 bash = {
