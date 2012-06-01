@@ -19,7 +19,7 @@ bash = {
 }
 ```
 
-The example explained step by step. Technically any Lsyncd configuration a Lua table with a set of keys filled out. Thus it starts by creating a variable called ```bash``` and assigns it a table with = { ... }.
+The example explained step by step. Technically, any Lsyncd configuration is a Lua table with a set of keys filled out. Thus it starts by creating a variable called ```bash``` and assigns it a table with = { ... }.
 
 ```Lua
 bash = {
@@ -27,7 +27,7 @@ bash = {
 }
 ```
 
-Now the table is filled with entries. Every entry having a key left of the equal sign and its value right of it. If no delay is specified this means immediate actions for Lsyncd. This example wants to aggregate changes for 5 seconds thus the next entry is:
+Now the table is filled with entries. Every entry having a key left of the equal sign and its value right of it. If no delay is specified, this means immediate actions for Lsyncd. This example wants to aggregate changes for 5 seconds thus the next entry is:
 
 ```Lua
     delay = 5,
@@ -65,11 +65,11 @@ Actions are specified by the 6 keys:
 
 </table>
 
-When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into a ```onDelete``` of the move origin and a ```onCreate``` of the move destination. That is if either is within the observer directory tree.
+When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into an ```onDelete``` of the move origin and an ```onCreate``` of the move destination. That is if either is within the observed directory tree.
 
 ```onStartup``` will always block all other actions for this _Sync_ until completed, regardless how big ```maxProcesses``` is.
 
-The action to be taken is specified as a Lua String. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or '[[TEXT]] as used in ```onStartup``` in the example above. 
+The action to be taken is specified as a Lua string. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or '[[TEXT]] as used in ```onStartup``` in the example above. 
 
 Any action starting with a "/" results in the binary starting at the beginning directly being called by Lsyncd. For example
 
@@ -149,12 +149,12 @@ A few words on the startup of the example. It looks a little more complicated, b
     onStartup = '[[if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]],
 ```
 
-By default Lsyncd ignores all exitcodes except onStartup which must result a 0 for it to continue. You can change this behavior by adding a ```exitcodes``` table.
+By default Lsyncd ignores all exit codes except onStartup which must return 0 for it to continue. You can change this behavior by adding a ```exitcodes``` table.
 
 ```Lua
     exitcodes = {[1] = "again", [2] = "die"}
 ```
-The keys specify the exitcode the string the action. 
+The keys specify for the exit code the string of the desired action. 
 
 <table>
 
