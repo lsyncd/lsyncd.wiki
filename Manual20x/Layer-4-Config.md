@@ -4,9 +4,9 @@ Layer 4 Config: Default Behavior
 [![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
 [![Image|align=right|float](Manual20x/next.png)](Layer-3-Config)
 </center>
-You can simply choose from a set of default configurations. There are currently two default configurations to choose from: __rsync__ and __rsyncssh__.
+You can simply choose from a set of default configurations. There are currently three default configurations to choose from: __rsync__, __rsyncssh__ and __direct__.
 
-To sync a local directory using default rsync behavior just add this to a config file:
+To sync a local directory using default rsync behavior, just add this to a config file:
 
 ```Lua
 sync {
@@ -16,7 +16,7 @@ sync {
 }
 ```
 
-The order of the arguments is of no importance. If target is a local directory, take care it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is an universal parameters that has must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Universally optional you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
+The order of the arguments is of no importance. If target is a local directory, take care that it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is a universal parameter that must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Universally optional you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
 
 One can also skip the initial rsync process by overriding the default ```init``` function with false:
 
