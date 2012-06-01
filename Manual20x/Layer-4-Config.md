@@ -83,6 +83,11 @@ sync {
 }
 ```
 
+default.direct
+-------------
+(Please document this default configuration.)
+
+
 Exclusions
 ----------
 Two additional parameters can be specified to sync{}:
