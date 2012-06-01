@@ -5,17 +5,17 @@ What's new in 2.0?
 [![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
 </center>
 
-  * Lsyncd 2.x allows you to specify different actions for different kind of events. Particularly moves can now be implemented to be moved locally at the target instead of hitherto deletion of the origin and retransfer of the destination.
+  * Lsyncd 2.x allows you to specify different actions for different kinds of events. In particular, moves can now be implemented to be moved locally at the target instead of deletion of the origin and retransfer of the destination.
 
-  * Multiple events on one file or directory are still collapsed as in Lsyncd 1.33+. But Lsyncd 2 tracks the kind of event and collapses events logically. E.g. A _Create_ and a _Modify_ will be collapsed in a _Create_; a _Modify_ and a _Delete_ into a _Delete_; etc.
+  * Multiple events on one file or directory are still collapsed as in Lsyncd 1.33+. But Lsyncd 2 tracks the kind of event and collapses events logically. E.g. A _Create_ and a _Modify_ will be collapsed into a _Create_; a _Modify_ and a _Delete_ into a _Delete_; etc.
 
-  * Multiple targets now each have their own waiting list of events. A slow responding targets server no longer delays other targets.
+  * Multiple targets now each have their own waiting list of events. A slow responding target server no longer delays other targets.
 
-  * Lsyncd can be configured to run multiple processes at once for one child. It will resolve any conflicts and only run processes in parallel for files and directories that don't interfere with each other.
+  * Lsyncd can be configured to run multiple processes at once for one child. It will resolve any conflicts and only run processes in parallel for files and directories that don't interfere with eachother.
 
-  * Lsyncd 2.x does no longer halt and wait for a return of child processes it spawned. The kernels inotify queue will thus continuously being drained making _Overflows_ less likely.
+  * Lsyncd 2.x does no longer halt and wait for a return of its child processes. The kernel's inotify queue will thus continuously being drained making _Overflows_ less likely.
 
-  * The format of the config file has changed completely. Instead of XML the configuration file has to be valid [http://www.lua.org/ Lua syntax]. 
+  * The format of the config file has changed completely. Instead of XML, the configuration file has to be valid [http://www.lua.org/ Lua syntax]. 
 
   * Consequently Lsyncd 2 has no binding to libxml2 anymore, but instead liblua5.1
 
@@ -27,7 +27,7 @@ What's new in 2.0?
 
   * Has improved exclude patterns.
 
-  * The new setting "statusfile" will instruct Lsyncd to periodically write a report of its status in this file. E.g. amount of directories being watched, events in queue, actions in process etc.
+  * The new setting "statusFile" will instruct Lsyncd to periodically write a report of its status in this file. E.g. amount of directories being watched, events in queue, actions in process etc.
 
   * A good part of the Lsyncd daemon itself is now coded in Lua. 
 
