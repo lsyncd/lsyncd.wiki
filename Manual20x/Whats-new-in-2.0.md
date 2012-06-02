@@ -1,5 +1,5 @@
-What's new in 2.0?
-==================
+What's new in version 2.0?
+==========================
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Examples)
 [![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
