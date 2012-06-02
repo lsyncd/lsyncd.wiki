@@ -11,6 +11,7 @@ Contents
 * **[Layer 2 Config: Advanced onAction](Layer 2 Config)**
 * **[Layer 1 Config: Inlets](Layer 1 Config)**
 * **[[Examples]]**
+* **[[FAQ]]**
 * **[Appendix 1: What's new in 2.0?](Whats new in 2.0)**
 * **[Appendix 2: Developer Manual](Dev Manual)**
 * **[[Media Review]]**
