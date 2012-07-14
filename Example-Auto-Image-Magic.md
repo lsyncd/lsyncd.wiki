@@ -5,7 +5,7 @@ This [example](Examples) is a layer 1 script to make a special "magic" directory
 
 The full script:
 
-```Lua
+```lua
 local formats = { jpg = true, gif = true, png = true }
 
 convert = {
