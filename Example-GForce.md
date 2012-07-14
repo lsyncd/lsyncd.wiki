@@ -3,7 +3,7 @@ Example GForce
 
 A Layer 3 [example](Examples) that forces a directory tree to be read/writeable by a group.
 
-```Lua
+```lua
 -----
 -- User configuration file for lsyncd.
 -- 
