@@ -1,7 +1,7 @@
 &nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Invoking)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behaviour)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behavior)
 </center>
 
 Lsyncd configuration files are valid [Lua syntax](http://www.lua.org/). It is designed to be simple yet potent. While rich configuration and simplicity are not opposites by themselves, some trade-offs are inevitable. To achieve both goals as far as possible, Lsyncd configuration can be done at different layers. Lower layers add adaptability while the interface becomes a bit more engaging.
@@ -86,5 +86,5 @@ Additionally some parameters can be configured, which are inherited by all _Sync
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Invoking)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behaviour)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behavior)
 </center>
