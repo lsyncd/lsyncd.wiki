@@ -1,7 +1,7 @@
 &nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-2-Config)
-[![Image|align=right|float](Manual20x/next.png)](Examples)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Examples)
 </center>
 
 Layer 2 allows you to create one process per one event. However, as with default rsync behavior you might want to call one process for several events. This can be done with inlets. When any event becomes ready Lsyncd calls the ```action``` entry with ```inlet``` as parameter. The ```inlet``` can be used to grab ready single events or event lists.
@@ -160,5 +160,5 @@ end,
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-2-Config)
-[![Image|align=right|float](Manual20x/next.png)](Examples)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Examples)
 </center>
