@@ -10,5 +10,5 @@
  + [Examples](Manual20x Examples)
 
 ##Appendices
- + [What's new in 2.0?](Lsyncd 2.0.* ‖ What's New?)
+ + [What's new in 2.0?](Lsyncd-2.0.*-‖-What's-New%3F)
  + [Developer Manual](syncd 2.0.* ‖  Developer Manual)
