@@ -1,7 +1,7 @@
 **[Lsyncd 2.0.* Manual Contents](Manual to Lsyncd 2.0.x)**
 
- + [Compiling Lsyncd](Manual20x Compiling Lsyncd)
- + [Invoking Lsyncd](Manual20x Invoking Lsyncd)
+ + [Compiling](Lsyncd 2.0.* ❫ compiling ❪)
+ + [Invoking](Manual20x Invoking Lsyncd)
  + [The Configuration File](Manual20x The Configuration File)
  + [Layer 4 Config: Default Behavior](Manual20x Layer 4 Config)
  + [Layer 3 Config: Simple onAction](Manual20x Layer 3 Config)
