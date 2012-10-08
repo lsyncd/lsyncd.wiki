@@ -4,10 +4,6 @@
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Invoking)
 </center>
 
-<div style="float: right;">
-Right
-</div>
-
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
 ```shell
