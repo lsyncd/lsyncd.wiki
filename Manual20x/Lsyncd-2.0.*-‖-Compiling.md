@@ -1,9 +1,9 @@
 &nbsp;
 
-[![Manual20x/prev.png|float|align=left](Manual-to-Lsyncd-2.0.x)
+[![Manual20x/prev.png|float|align=left]
 
-[[next.png|float|align=right]]
-[[next.png]]
+[[prev.png|float|align=right]](Manual-to-Lsyncd-2.0.x)
+[[next.png|float|align=left]]
 
 (Invoking-lsyncd)
 
