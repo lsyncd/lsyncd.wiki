@@ -7,7 +7,7 @@
 
 (Invoking-lsyncd)
 
-[![Image](next.png)](http://your Link Here.com "Description")
+[![next.png]](http://your Link Here.com "Description")
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
