@@ -4,9 +4,12 @@
 
 [[prev.png|float|align=left]](Manual-to-Lsyncd-2.0.x)
 [[next.png|float|align=right]]
-[![Image](Manual20x/next.png|align=right|float)](Invoking-lsyncd)
 
 (Invoking-lsyncd)
+
+[![Image](Manual20x/next.png|align=right|float)](Invoking-lsyncd)
+[![Image](next.png|align=right|float)](Invoking-lsyncd)
+[![Image](next.png)|align=right|float](Invoking-lsyncd)
 
 [![next.png]](http://your Link Here.com "Description")
 
