@@ -1,7 +1,6 @@
-Invoking Lsyncd
-===============
+&nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Compiling-Lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Compiling)
 [![Image|align=right|float](Manual20x/next.png)](The-Configuration-File)
 </center>
 
@@ -71,6 +70,6 @@ lsyncd -log Exec CONFIGFILE
 ```
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Compiling-Lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Compiling)
 [![Image|align=right|float](Manual20x/next.png)](The-Configuration-File)
 </center>

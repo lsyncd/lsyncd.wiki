@@ -1,18 +1,12 @@
-Test
-====================
-
-<table width="100%>
-<tr><td>TEST</td>
-</td>muh</td>
-</tr>
-</table>
-
-Left<div style="float:right; displax: block;">RIGHT</div>
-
+&nbsp;
 <center>
-(Manual-to-Lsyncd-2.0.x)
-[![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.0.x)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Invoking)
 </center>
+
+<div style="float: right;">
+Right
+</div>
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
@@ -26,5 +20,5 @@ When you grabbed the source directly from subversion, run ```./autogen.sh``` fir
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.0.x)
-[![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Invoking)
 </center>
