@@ -3,16 +3,21 @@ Manual to Lsyncd 2.0.*
 <center>[![Image|align=right|float](Manual20x/next.png)](Compiling-lsyncd)</center>
 Contents
 --------
-* **[Compiling Lsyncd](M20x Compiling Lsyncd)**
-* **[Invoking Lsyncd](M20x Invoking Lsyncd)**
-* **[The Configuration File](M20x The Configuration File)**
-* **[Layer 4 Config: Default Behavior](M20x Layer 4 Config)**
-* **[Layer 3 Config: Simple onAction](M20x Layer 3 Config)**
-* **[Layer 2 Config: Advanced onAction](M20x Layer 2 Config)**
-* **[Layer 1 Config: Inlets](M20x Layer 1 Config)**
-* **[Examples](M20x Examples)**
-* **[FAQ](M20x FAQ)**
-* **[Appendix 1: What's new in 2.0?](M20x Whats new in 2.0)**
-* **[Appendix 2: Developer Manual](M20x Dev Manual)**
-* **[[Media Review]]**
+ + **[Compiling](Lsyncd 2.0.* ‖ Compiling)**
+ + **[Invoking](Lsyncd 2.0.* ‖ Invoking)**
+ + **[The Configuration File](Lsyncd 2.0.* ‖ The Configuration File)**
+ + **[Layer 4 Config: Default Behavior](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behaviour)**
+ + **[Layer 3 Config: Simple onAction](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)**
+ + **[Layer 2 Config: Advanced onAction](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)**
+ + **[Layer 1 Config: Inlets](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)**
+ + **[Examples](Lsyncd 2.0.* ‖ Examples)**
+
+##Appendices
+ + **[What's new in 2.0?](Lsyncd-2.0.*-‖-What's-New%3F)**
+ + **Developer Manual](Lsyncd 2.0.* ‖  Developer Manual)**
+
+##Extra
+ + **[[FAQ]]**
+ + **[[Media Review]]**
+
 <center>[![Image|align=right|float](Manual20x/next.png)](Compiling-lsyncd)</center>
