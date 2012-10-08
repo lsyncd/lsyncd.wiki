@@ -3,7 +3,7 @@
 [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
 </center>
 
-<MTMarkdownOptions output='html4'>
+<MTMarkdownOptions output='raw'>
 <span style="float: right; display: block;">right</span>
 </MTMarkdownOptions>
 
