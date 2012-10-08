@@ -1,5 +1,4 @@
-The Configuration File
-======================
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Invoking)
 [![Image|align=right|float](Manual20x/next.png)](Layer-4-Config)
