@@ -1,7 +1,7 @@
 &nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
-[![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
 </center>
 
 In this layer, custom configurations can be created. This example will use bash commands to keep a local directory in sync.
@@ -171,5 +171,5 @@ All other values let Lsyncd continue normally.
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
-[![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
 </center>
