@@ -2,11 +2,12 @@
 
 [![Manual20x/prev.png|float|align=left]
 
-[[prev.png|float|align=right]](Manual-to-Lsyncd-2.0.x)
-[[next.png|float|align=left]]
+[[prev.png|float|align=left]](Manual-to-Lsyncd-2.0.x)
+[[next.png|float|align=right]]
 
 (Invoking-lsyncd)
 
+[![Image](next.png)](http://your Link Here.com "Description")
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
