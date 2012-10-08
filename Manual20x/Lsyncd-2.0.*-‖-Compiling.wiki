@@ -7,7 +7,7 @@ Test
 </tr>
 </table>
 
-{{float right|'''This text is floated right with no offset.'''}}
+Left<span style="float:right>RIGHT</span>
 
 <center>
 (Manual-to-Lsyncd-2.0.x)
