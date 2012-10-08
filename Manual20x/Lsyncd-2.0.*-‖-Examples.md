@@ -1,5 +1,4 @@
-Examples
-========
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 [![Image|align=right|float](Manual20x/next.png)](Whats-new-in-2.0)
