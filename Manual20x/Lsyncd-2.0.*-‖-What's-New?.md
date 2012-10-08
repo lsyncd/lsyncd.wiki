@@ -1,6 +1,6 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Examples)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Examples)
 [![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
 </center>
 
@@ -32,6 +32,6 @@
 
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Examples)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Examples)
 [![Image|align=right|float](Manual20x/next.png)](Dev-Manual)
 </center>
