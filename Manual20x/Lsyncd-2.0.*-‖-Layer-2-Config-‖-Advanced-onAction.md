@@ -1,6 +1,6 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 </center>
 
