@@ -1,7 +1,7 @@
 The Configuration File
 ======================
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Invoking-Lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Invoking)
 [![Image|align=right|float](Manual20x/next.png)](Layer-4-Config)
 </center>
 
@@ -86,6 +86,6 @@ Additionally some parameters can be configured, which are inherited by all _Sync
 </table>
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Invoking-Lsyncd)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Invoking)
 [![Image|align=right|float](Manual20x/next.png)](Layer-4-Config)
 </center>
