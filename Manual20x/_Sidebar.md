@@ -3,7 +3,7 @@
  + [Compiling](Lsyncd 2.0.* ‖ Compiling)
  + [Invoking](Lsyncd 2.0.* ‖ Invoking)
  + [The Configuration File](Lsyncd 2.0.* ‖ The Configuration File)
- + [Layer 4 Config: Default Behavior](Lsyncd 2.0.* ‖ Layer 4 Config: Default Behaviour)
+ + [Layer 4 Config: Default Behavior](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behaviour)
  + [Layer 3 Config: Simple onAction](Lsyncd 2.0.* ‖ Layer 3 Config)
  + [Layer 2 Config: Advanced onAction](Lsyncd 2.0.* ‖ Layer 2 Config)
  + [Layer 1 Config: Inlets](Lsyncd 2.0.* ‖ Layer 1 Config)
