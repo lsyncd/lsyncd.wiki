@@ -1,12 +1,12 @@
 **[Lsyncd 2.0.* Manual Contents](Manual to Lsyncd 2.0.x)**
 
- + [Compiling](Lsyncd 2.0.* ❫ compiling ❪)
- + [Invoking](Manual20x Invoking Lsyncd)
- + [The Configuration File](Manual20x The Configuration File)
- + [Layer 4 Config: Default Behavior](Manual20x Layer 4 Config)
- + [Layer 3 Config: Simple onAction](Manual20x Layer 3 Config)
- + [Layer 2 Config: Advanced onAction](Manual20x Layer 2 Config)
- + [Layer 1 Config: Inlets](Manual20x Layer 1 Config)
+ + [Compiling](Lsyncd 2.0.* ‖ Compiling)
+ + [Invoking](Lsyncd 2.0.* ‖ Invoking)
+ + [The Configuration File](Lsyncd 2.0.* ‖ The Configuration File)
+ + [Layer 4 Config: Default Behavior](Lsyncd 2.0.* ‖ Layer 4 Config)
+ + [Layer 3 Config: Simple onAction](Lsyncd 2.0.* ‖ Layer 3 Config)
+ + [Layer 2 Config: Advanced onAction](Lsyncd 2.0.* ‖ Layer 2 Config)
+ + [Layer 1 Config: Inlets](Lsyncd 2.0.* ‖ Layer 1 Config)
  + [Examples](Manual20x Examples)
 
 ##Appendices
