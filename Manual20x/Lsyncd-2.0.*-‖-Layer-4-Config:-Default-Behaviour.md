@@ -1,5 +1,4 @@
-Layer 4 Config: Default Behavior
-================================
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
 [![Image|align=right|float](Manual20x/next.png)](Layer-3-Config)
