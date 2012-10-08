@@ -7,7 +7,7 @@ Test
 </tr>
 </table>
 
-Left<span style="float:right">RIGHT</span>
+Left<span style="float:right; displax: block;">RIGHT</span>
 
 <center>
 (Manual-to-Lsyncd-2.0.x)
