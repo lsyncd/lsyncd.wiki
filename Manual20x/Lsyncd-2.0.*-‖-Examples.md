@@ -1,7 +1,7 @@
 Examples
 ========
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-1-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 [![Image|align=right|float](Manual20x/next.png)](Whats-new-in-2.0)
 </center>
 
@@ -20,6 +20,6 @@ Layer 1 Examples
  * [[Example Auto Image Magic]]: creates a "magic" directory in which all images placed into will be converted to other file formats
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-1-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 [![Image|align=right|float](Manual20x/next.png)](Whats-new-in-2.0)
 </center>
