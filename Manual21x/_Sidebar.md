@@ -1,4 +1,4 @@
-**[Lsyncd 2.0.* Manual Contents](Manual to Lsyncd 2.0.x)**
+**[Lsyncd 2.1.* Manual Contents](Manual to Lsyncd 2.1.x)**
 
  + [[Compiling Lsyncd]]
  + [[Invoking Lsyncd]]
@@ -10,5 +10,5 @@
  + [[Examples]]
 
 ##Appendices
- + [What's new in 2.0?](Whats new in 2.0)
+ + [What's new in 2.1?](Whats new in 2.1)
  + [Developer Manual](Dev Manual)
