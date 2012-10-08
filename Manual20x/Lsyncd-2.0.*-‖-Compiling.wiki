@@ -1,3 +1,14 @@
+Test
+====================
+
+<table width="100%>
+<tr><td>TEST</td>
+</td>muh</td>
+</tr>
+</table>
+
+{{float right|'''This text is floated right with no offset.'''}}
+
 <center>
 (Manual-to-Lsyncd-2.0.x)
 [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
