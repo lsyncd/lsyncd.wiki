@@ -7,8 +7,8 @@
  + [Layer 3 Config: Simple onAction](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)
  + [Layer 2 Config: Advanced onAction](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
  + [Layer 1 Config: Inlets](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
- + [Examples](Manual20x Examples)
+ + [Examples](Lsyncd 2.0.* ‖ Examples)
 
 ##Appendices
  + [What's new in 2.0?](Lsyncd-2.0.*-‖-What's-New%3F)
- + [Developer Manual](syncd 2.0.* ‖  Developer Manual)
+ + [Developer Manual](Lsyncd 2.0.* ‖  Developer Manual)
