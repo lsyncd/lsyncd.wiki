@@ -1,6 +1,6 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-2-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Examples)
 </center>
 
@@ -159,6 +159,6 @@ end,
 ```
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-2-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Examples)
 </center>
