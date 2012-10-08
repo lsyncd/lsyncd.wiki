@@ -7,6 +7,7 @@ Test
 </tr>
 </table>
 
+<right>Right</right>
 Left<div style="float:right; displax: block;">RIGHT</div>
 
 <center>
