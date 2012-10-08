@@ -1,5 +1,6 @@
 Compiling Lsyncd
 ================
+
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.0.x)
 [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
