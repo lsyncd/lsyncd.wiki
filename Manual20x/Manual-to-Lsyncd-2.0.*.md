@@ -1,5 +1,4 @@
-Manual to Lsyncd 2.0.*
-======================
+&nbsp;
 <center>[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Compiling)</center>
 Contents
 --------
