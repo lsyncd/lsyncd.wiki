@@ -1,7 +1,7 @@
 &nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
-[![Image|align=right|float](Manual20x/next.png)](Layer-1-Config)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 </center>
 
 While Layer 4 and 3 feel like normal configuration files, Layer 2 and 1 enter the realm of coding. It is thus supposed you have some coding knowledge when using Layer 2 or 1.
@@ -142,5 +142,5 @@ Layer 3 is nothing else than Lsyncd automatically write Layer 2 functions for yo
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
-[![Image|align=right|float](Manual20x/next.png)](Layer-1-Config)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 </center>
