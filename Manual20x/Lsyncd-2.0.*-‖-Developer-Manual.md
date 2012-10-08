@@ -1,5 +1,4 @@
-Developer Manual
-================
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Whats-New-In-2.0)
 </center>
