@@ -1,5 +1,4 @@
-Layer 1 Config: Inlets
-======================
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-2-Config)
 [![Image|align=right|float](Manual20x/next.png)](Examples)
