@@ -3,9 +3,9 @@
 [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
 </center>
 
-<MTMarkdownOptions output="raw">
-<span style="float: right; display: block;">right</span>
-</MTMarkdownOptions>
+<div style="float: right;">
+Right
+</div>
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
