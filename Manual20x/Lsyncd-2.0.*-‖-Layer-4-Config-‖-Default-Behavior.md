@@ -1,6 +1,6 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ The Configuration File)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)
 </center>
 You can simply choose from a set of default configurations. There are currently three default configurations to choose from: __rsync__, __rsyncssh__ and __direct__.
@@ -118,6 +118,6 @@ Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler
 
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](The-Configuration-File)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ The Configuration File)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)
 </center>
