@@ -1,19 +1,11 @@
-Test
-====================
-
-<table width="100%>
-<tr><td>TEST</td>
-</td>muh</td>
-</tr>
-</table>
-
-<right>Right</right>
-Left<div style="float:right; displax: block;">RIGHT</div>
-
 <center>
 (Manual-to-Lsyncd-2.0.x)
 [![Image|align=right|float](Manual20x/next.png)](Invoking-lsyncd)
 </center>
+
+<MTMarkdownOptions output='html4'>
+<span style="float: right; display: block;>right</span>
+</MTMarkdownOptions>
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
 
