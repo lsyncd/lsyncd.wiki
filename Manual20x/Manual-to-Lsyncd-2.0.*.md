@@ -1,6 +1,6 @@
 Manual to Lsyncd 2.0.*
 ======================
-<center>[![Image|align=right|float](Manual20x/next.png)](Compiling-lsyncd)</center>
+<center>[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Compiling)</center>
 Contents
 --------
  + **[Compiling](Lsyncd 2.0.* ‖ Compiling)**
@@ -20,4 +20,4 @@ Contents
  + **[[FAQ]]**
  + **[[Media Review]]**
 
-<center>[![Image|align=right|float](Manual20x/next.png)](Compiling-lsyncd)</center>
+<center>[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Compiling)</center>
