@@ -170,6 +170,6 @@ The keys specify for the exit code the string of the desired action.
 All other values let Lsyncd continue normally.
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 4 Config ‖ Default Behaviour)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 2 Config ‖ Advanced onAction)
 </center>
