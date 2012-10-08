@@ -4,6 +4,7 @@
 
 [[prev.png|float|align=left]](Manual-to-Lsyncd-2.0.x)
 [[next.png|float|align=right]]
+[![Image](Manual20x/next.png|align=right|float)](Invoking-lsyncd)
 
 (Invoking-lsyncd)
 
