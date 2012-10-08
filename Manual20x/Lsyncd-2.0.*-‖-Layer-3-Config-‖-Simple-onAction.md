@@ -1,5 +1,4 @@
-Layer 3 Config: Simple onAction
-===============================
+&nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Layer-4-Config)
 [![Image|align=right|float](Manual20x/next.png)](Layer-2-Config)
