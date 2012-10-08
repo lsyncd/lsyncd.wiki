@@ -4,7 +4,7 @@
 </center>
 
 <MTMarkdownOptions output='html4'>
-<span style="float: right; display: block;>right</span>
+<span style="float: right; display: block;">right</span>
 </MTMarkdownOptions>
 
 Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
