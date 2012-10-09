@@ -64,20 +64,18 @@ Actions are specified by the 6 keys:
 
 </table>
 
-When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into an ```onDelete``` of the move origin and an ```onCreate``` of the move destination. That is if either is within the observed directory tree.
+When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into an ```onDelete``` of the move origin and an ```onCreate``` of the move destination. That is if either is within the observed directory tree. ```onStartup``` will always block all other actions for this _Sync_ until completed.
 
- ```onStartup``` will always block all other actions for this _Sync_ until completed, regardless how big ```maxProcesses``` is.
+The action to be taken is specified as a Lua string. Thus actions can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or '[[TEXT]] as used in ```onStartup``` in the example above. 
 
-The action to be taken is specified as a Lua string. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or '[[TEXT]] as used in ```onStartup``` in the example above. 
-
-Any action starting with a "/" results in the binary starting at the beginning directly being called by Lsyncd. For example
+Any action starting with a "/" instructs Lsyncd to directly call the binary file at the beginning instead of spawning an additional shell. For example
 
 ```Lua
    onCreate = "/usr/bin/zip /usr/var/all.zip ^sourceName"
    onModify = "/usr/bin/zip /usr/var/all.zip ^sourceName"
 ```
 
-will add any newly created and modified files to /usr/var/all.zip using absolute path names. Any action not starting with a "/" will result in Lsyncd spawning a shell to execute the action as command. For example see above.
+will add any newly created and modified files to /usr/var/all.zip using absolute path names. Any action not starting with a "/" will result in Lsyncd spawning a shell to execute the action as command.
 
 Variable arguments are specified with the caret symbol ^. It has been chosen over $ or other symbols to be less conflicting with standard shell conventions. 
 
