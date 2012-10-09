@@ -55,6 +55,7 @@ sync {
         compress = true,
     }
 }
+```
 
 Following a table of options for the ```rsync``` parameter are. Please look up on the Rsync documentation for in depth explanation of these.
 
