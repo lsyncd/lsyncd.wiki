@@ -14,6 +14,8 @@
 
 * Lsyncd 2.1 will exit with exitcode 143 after it received a SIGTERM.
 
+* By users request, Lsyncd default implementations now accept 'running' and 'startup' as additional options to ```delete```.
+
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ Examples)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Developer Manual)
