@@ -15,7 +15,7 @@ sync {
 }
 ```
 
-The order of the arguments is of no importance. If target is a local directory, take care that it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is a universal parameter that must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Universally optional you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
+The order of the arguments is of no importance. If target is a local directory, take care that it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is a universal parameter that must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Optionally you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
 
 One can also skip the initial rsync process by overriding the default ```init``` function with false:
 
@@ -30,17 +30,17 @@ sync {
 
 This is an optimization which can be dangerous; so, please use only if you are sure that source and target are synchronized when Lsyncd is started.
 
-In the following, the two default behaviors that you can select from are explained.
+The default behaviors you can select from are following:
 
 default.rsync
 -------------
-The default rsync configuration will aggregate events up to 20 seconds or 1000 separate uncollapsible events, which ever happens first. Then it will spawn one rsync with a filter of all files that actually changed. The filter list is transfered trough a pipe. A call from Lsyncd to rsync will thus look like this:
+The default rsync configuration will aggregate events up to ```delay``` seconds or 1000 separate uncollapsible events, which ever happens first. Then it will spawn one Rsync with a filter of all files that  changed. The filter list is transmitted to Rsync trough a pipe. A call from Lsyncd to Rsync will thus look like this:
 
 ```shell
 /usr/bin/rsync -ltsd --delete --include-from=- --exclude=* SOURCE TARGET
 ```
 
-You can change the "-lts" part by specifying other ```rsyncOpts```. 'd' or 'r' options are appended to ```rsyncOpts``` by default.rsync as needed.
+You can change the options Rsync is called and the Rsync binary that is call with the ```rsync``` parameter.
 
 Example:
 
@@ -49,20 +49,184 @@ sync {
     default.rsync,
     source    = "/home/user/src/",
     target    = "foohost.com:~/trg/",
-    rsyncOpts = "-ltus"
+    rsync     = {
+        binary   = "/usr/local/bin/rsync",
+        archive  = true,
+        compress = true,
+    }
 }
-```
 
-Note that the ```rsyncOpts``` value must be written as a list of strings if it would contain spaces otherwise, e.g.
+Following a table of options for the ```rsync``` parameter are. Please look up on the Rsync documentation for in depth explanation of these.
 
-```Lua
-sync {
-    default.rsync,
-    source    = "/home/user/src/",
-    target    = "foohost.com:~/trg/",
-    rsyncOpts = {"-ltus", "--numeric-ids", "--bwlimit=10000"}
-}
-```
+<table>
+
+ <tr><td> binary
+</td><td> =
+</td><td> FILENAME
+</td><td> Lsyncd calls this binary as rsync (default: ```/usr/bin/rsync```)
+</td></tr>
+
+ <tr><td> verbose
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> quiet
+</td><td> =
+</td><td> true
+</td><td>a
+</td></tr>
+
+ <tr><td> checksum
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> update
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> links
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
+ <tr><td> copy_links
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> hard_links
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> perms
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> executability
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> acls
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> xattrs
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> owner
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> group
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> times
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
+ <tr><td> sparse
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> dry_run
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> whole_file
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> one_file_system
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> prune_empty_dirs
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> ignore_times
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> compress
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> cvs_exclude
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> protect_args
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
+ <tr><td> ipv4
+</td><td> =
+</td><td> true
+</td><td> 
+</td></tr>
+
+ <tr><td> ipv6
+</td><td> =
+</td><td> true
+</td><td> 
+</td></tr>
+
+ <tr><td> rsh
+</td><td> =
+</td><td> COMMAND
+</td><td> 
+</td></tr>
+
+ <tr><td> rsync_path
+</td><td> =
+</td><td> PATH
+</td><td> (path to rsync on remote host)
+</td></tr>
 
 default.rsyncssh
 ----------------
