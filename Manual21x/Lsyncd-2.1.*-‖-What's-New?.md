@@ -16,6 +16,10 @@
 
 * By users request, Lsyncd default implementations now accept 'running' and 'startup' as additional options to ```delete```.
 
+* Lsyncd 2.1 is compatible with Lua 5.2 as well as 5.1, as long as the Lua 5.2 has been compiled with ```LUA_COMPAT_ALL```. Future Lsyncd versions might drop compatibility with 5.1
+
+* Dennis Schridde provided some nice improvements to the Lsyncd's autoconf building system. 
+
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ Examples)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Developer Manual)
