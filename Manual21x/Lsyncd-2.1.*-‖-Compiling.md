@@ -4,7 +4,7 @@
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Invoking)
 </center>
 
-Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz-file and run:
+Building Lsyncd is a straightforward standard process for Unix packages. Unpack the downloaded tar.gz file and run:
 
 ```shell
 ./configure
