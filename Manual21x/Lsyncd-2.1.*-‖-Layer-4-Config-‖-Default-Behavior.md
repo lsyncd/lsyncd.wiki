@@ -57,7 +57,7 @@ sync {
 }
 ```
 
-Following a table of options for the ```rsync``` parameter are. Please look up on the Rsync documentation for in depth explanation of these.
+Following a table of options for the ```rsync``` parameter are. Please look up on the Rsync documentation for in depth explanation of the options.
 
 <table>
 
@@ -228,6 +228,8 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> PATH
 </td><td> (path to rsync on remote host)
 </td></tr>
+
+</table>
 
 default.rsyncssh
 ----------------
