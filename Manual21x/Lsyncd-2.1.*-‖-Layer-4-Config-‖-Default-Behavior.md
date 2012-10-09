@@ -232,7 +232,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> _extra
 </td><td> =
 </td><td> STRING TABLE
-</td><td> If absolutely needed additional arguments can be specified as STRING or TABLE or STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by above options, please request it from the Lsyncd project. Most notably, do not add here -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd <-> Rsync communication.
+</td><td> If absolutely needed additional arguments can be specified as STRING or TABLE of STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by above options, please request it from the Lsyncd project. Most notably, do not add here -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd <-> Rsync communication.
 </td></tr>
 
 </table>
