@@ -12,7 +12,7 @@
 
 * Lsyncd's default syncs now implement a ```checkgauge```. This means any parameters to ```sync{}``` not known to respective default implementation will now raise and error instead of silently ignore it.
 
-* Lsyncd 2.1 will exit with exitcode 143 after it received a SIGTERM.
+* Lsyncd 2.1 will exit with exitcode 143 after it received a SIGTERM and all child processes finished.
 
 * By users request, Lsyncd default implementations now accept 'running' and 'startup' as additional options to ```delete```.
 
