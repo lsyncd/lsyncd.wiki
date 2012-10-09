@@ -3,7 +3,7 @@
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ The Configuration File)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Layer 3 Config ‖ Simple onAction)
 </center>
-You can simply choose from a set of default configurations. There are currently three default configurations to choose from: __rsync__, __rsyncssh__ and __direct__.
+You can simply choose from a set of default implementations. There are currently three default implementations to choose from: __rsync__, __rsyncssh__ and __direct__.
 
 To sync a local directory using default rsync behavior, just add this to a config file:
 
@@ -348,6 +348,39 @@ Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler
  * ```*``` matches zero or more characters that are not a slash
  * ```**``` matches zero or more characters, this can be slashes.
 
+Deletions
+---------
+By default Lsyncd will delete files on the target that are not present at the source since this is a fundamental part of the idea of keeping the target in sync with the source. However, many users requested exceptions for this out of various reasons, so all default implementations take ```delete``` as additional parameter. 
+
+Valid values for ```delete``` are:
+
+<table>
+
+ <tr><td> delete
+</td><td> =
+</td><td> true
+</td><td> Default. Lsyncd will delete on the target whatever is not in the source. At startup and whats being deleted during normal operation.
+</td></tr>
+
+ <tr><td> delete
+</td><td> =
+</td><td> false
+</td><td> Lsyncd will not delete any files on the target. Not on and startup nor on normal operation. (Overwrites are possible tough)
+</td></tr>
+
+ <tr><td> delete
+</td><td> =
+</td><td> 'startup'
+</td><td> Lsyncd will delete files on the target when it starts up but not on normal operation.
+</td></tr>
+
+ <tr><td> delete
+</td><td> =
+</td><td> 'running'
+</td><td> Lsyncd will not delete files on the target when it starts up but will delete those that are removed during normal operation.
+</td></tr>
+
+</table>
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ The Configuration File)
