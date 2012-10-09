@@ -76,7 +76,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> quiet
 </td><td> =
 </td><td> true
-</td><td>a
+</td><td>
 </td></tr>
 
  <tr><td> checksum
