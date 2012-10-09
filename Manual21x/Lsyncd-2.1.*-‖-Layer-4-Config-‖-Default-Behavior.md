@@ -64,7 +64,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> binary
 </td><td> =
 </td><td> FILENAME
-</td><td> Lsyncd calls this binary as rsync (default: ```/usr/bin/rsync```)
+</td><td> Lsyncd calls this binary as rsync (default: /usr/bin/rsync)
 </td></tr>
 
  <tr><td> verbose
@@ -233,9 +233,9 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 
 default.rsyncssh
 ----------------
-This configuration differs from standard rsync in that it uses ssh commands to move files or directory locally at the target instead of transferring them over the wire. This configuration does spawn rsync processes like default.ssh but additionally will spawn ```/usr/bin/ssh HOST mv ORIGIN DESTINATION``` commands. Per default it waits up to 10 seconds and will spawn up to 10 synchronous processes.
+This configuration differs from standard rsync in that it uses ssh commands to move files or directories locally at the target instead of transferring them over the wire. This configuration does spawn Rsync processes like default.rsync but additionally will spawn ```/usr/bin/ssh HOST mv ORIGIN DESTINATION``` commands. 
 
-Different to default.rsync it does not take an uniform ```target``` parameter, but needs ```host``` and ```targetdir``` separated. Again rsync's options can be changed with ```rsyncOpts```.
+Different to default.rsync it does not take an uniform ```target``` parameter, but needs ```host``` and ```targetdir``` separated. Rsync's options can be changed with the ```rsync``` parameter like in default.rsync described above.
 
 Example:
 
@@ -245,14 +245,22 @@ sync {
     source    = "/home/user/src/",
     host      = "foohost.com",
     targetdir = "~/trg/",
-    rsyncOpts = "-ltus"
 }
 ```
 
 default.direct
 -------------
-(Please document this default configuration.)
+Default.direct can be used to keep two local directories in sync with better performance than simply using default.rsync. Default.direct uses on startup rsync just like default.rsync to initially synchronize the target directory with the source directory. However, during normal operation default.direct uses /bin/cp, /bin/rm and /bin/mv to keep the synchronization. All parameters are just like default.rsync.
 
+Example:
+
+```Lua
+sync {
+    default.direct,
+    source  = "/home/user/src/",
+    target  = "/home/user/trg/"
+}
+```
 
 Exclusions
 ----------
