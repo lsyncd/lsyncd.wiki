@@ -229,13 +229,70 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> (path to rsync on remote host)
 </td></tr>
 
+ <tr><td> _extra
+</td><td> =
+</td><td> STRING TABLE
+</td><td> If absolutely needed additional arguments can be specified as STRING or TABLE or STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by above options, please request it from the Lsyncd project. Most notably, do not add here -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd <-> Rsync communication.
+</td></tr>
+
 </table>
 
 default.rsyncssh
 ----------------
 This configuration differs from standard rsync in that it uses ssh commands to move files or directories locally at the target instead of transferring them over the wire. This configuration does spawn Rsync processes like default.rsync but additionally will spawn ```/usr/bin/ssh HOST mv ORIGIN DESTINATION``` commands. 
 
-Different to default.rsync it does not take an uniform ```target``` parameter, but needs ```host``` and ```targetdir``` separated. Rsync's options can be changed with the ```rsync``` parameter like in default.rsync described above.
+Different to default.rsync it does not take an uniform ```target``` parameter, but needs ```host``` and ```targetdir``` separated.
+
+Rsync's options can be changed with the ```rsync``` parameter like in default.rsync described above.
+
+Additional to that ssh can be configured by the ```ssh``` parameter.
+
+<table>
+
+ <tr><td> binary
+</td><td> =
+</td><td> FILENAME
+</td><td> Lsyncd calls this binary as ssh (default: /usr/bin/ssh)
+</td></tr>
+
+ <tr><td> port
+</td><td> =
+</td><td> PORT
+</td><td> Adds --port=PORT to the call to ssh.
+</td></tr>
+
+ <tr><td> _extra
+</td><td> =
+</td><td> STRING TABLE
+</td><td> Similar to rsync._extra this can be used as quick workaround if absolutely needed.
+</td></tr>
+
+</table>
+
+Lsyncd will call ```xargs``` on the remote host to handle multiple tasks in a single connection. Xargs options can be specified by, just guessed it, the xargs parameter.
+
+<table>
+
+ <tr><td> binary
+</td><td> =
+</td><td> FILENAME
+</td><td> Lsyncd calls this binary as xargs on the remote host (default: /usr/bin/xargs)
+</td></tr>
+
+ <tr><td> delimiter
+</td><td> =
+</td><td> DELIMTER
+</td><td> delimiting character to seperate filenames. By default the 0 character is used. Very old holds may need newline instead.
+</td></tr>
+
+ <tr><td> _extra
+</td><td> =
+</td><td> STRING TABLE
+</td><td> By default { '-0', 'rm -rf' }. Remove the -0 if you chose newline delimiter instead. Otherwise leave it as is.
+</td></tr>
+
+</table>
+
 
 Example:
 
