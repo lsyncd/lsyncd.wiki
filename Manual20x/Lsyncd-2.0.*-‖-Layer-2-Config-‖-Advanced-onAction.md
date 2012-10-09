@@ -141,6 +141,6 @@ There can only be one child process associated to a event.
 Layer 3 is nothing else than Lsyncd automatically write Layer 2 functions for you on initialization. Start Lsyncd with ```-log FWrite``` on a Layer 3 configuration to see what functions it dynamically writes and loads for you. Thus Layer 3 and 2 can also be be mixed at will.
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Layer-3-Config)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Layer 3 Config ‖ Simple onAction)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ Layer 1 Config ‖ Inlets)
 </center>
