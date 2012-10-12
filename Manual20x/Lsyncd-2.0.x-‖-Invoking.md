@@ -1,7 +1,7 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Compiling)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ The Configuration File)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.x ‖ Compiling)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.x ‖ The Configuration File)
 </center>
 
 As any Unix tool, Lsyncd will print a synopsis of its command line options when called with --help. 
@@ -70,6 +70,6 @@ lsyncd -log Exec CONFIGFILE
 ```
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.* ‖ Compiling)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.* ‖ The Configuration File)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.0.x ‖ Compiling)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.0.x ‖ The Configuration File)
 </center>

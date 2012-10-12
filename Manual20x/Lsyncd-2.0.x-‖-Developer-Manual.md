@@ -1,6 +1,6 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd-2.0.*-‖-What's-New%3F)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd-2.0.x-‖-What's-New%3F)
 </center>
 
 RoadMap Lsyncd 2.1+: (any future versions)
@@ -51,5 +51,5 @@ Lua was chosen over other script languages not because I think Lua is the greate
 
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd-2.0.*-‖-What's-New%3F)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd-2.0.x-‖-What's-New%3F)
 </center>

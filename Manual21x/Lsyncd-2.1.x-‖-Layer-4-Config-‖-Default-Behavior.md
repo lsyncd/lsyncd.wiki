@@ -1,7 +1,7 @@
 &nbsp;
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ The Configuration File)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Layer 3 Config ‖ Simple onAction)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.x ‖ The Configuration File)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.x ‖ Layer 3 Config ‖ Simple onAction)
 </center>
 You can simply choose from a set of default implementations. There are currently three default implementations to choose from: __rsync__, __rsyncssh__ and __direct__.
 
@@ -383,6 +383,6 @@ Valid values for ```delete``` are:
 </table>
 
 <center>
-[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.* ‖ The Configuration File)
-[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.* ‖ Layer 3 Config ‖ Simple onAction)
+[![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.x ‖ The Configuration File)
+[![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.x ‖ Layer 3 Config ‖ Simple onAction)
 </center>
