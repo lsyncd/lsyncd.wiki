@@ -67,13 +67,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> Lsyncd calls this binary as rsync (default: /usr/bin/rsync)
 </td></tr>
 
- <tr><td> dry_run
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> quiet
+ <tr><td> acls
 </td><td> =
 </td><td> true
 </td><td>
@@ -85,31 +79,13 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td>
 </td></tr>
 
- <tr><td> links
+ <tr><td> compress
 </td><td> =
 </td><td> true
-</td><td> (set by Lsyncd by default)
+</td><td>
 </td></tr>
 
  <tr><td> copy_links
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> hard_links
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> acls
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
-x <tr><td> compress
 </td><td> =
 </td><td> true
 </td><td>
@@ -121,7 +97,19 @@ x <tr><td> compress
 </td><td>
 </td></tr>
 
+ <tr><td> dry_run
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
  <tr><td> executability
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> hard_links
 </td><td> =
 </td><td> true
 </td><td>
@@ -131,6 +119,12 @@ x <tr><td> compress
 </td><td> =
 </td><td> true
 </td><td>
+</td></tr>
+
+ <tr><td> links
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
 </td></tr>
 
  <tr><td> ipv4
@@ -170,6 +164,12 @@ x <tr><td> compress
 </td></tr>
 
  <tr><td> prune_empty_dirs
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> quiet
 </td><td> =
 </td><td> true
 </td><td>
