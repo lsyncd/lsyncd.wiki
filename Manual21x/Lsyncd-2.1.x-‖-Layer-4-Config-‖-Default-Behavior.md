@@ -67,7 +67,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> Lsyncd calls this binary as rsync (default: /usr/bin/rsync)
 </td></tr>
 
- <tr><td> verbose
+ <tr><td> dry_run
 </td><td> =
 </td><td> true
 </td><td>
@@ -80,12 +80,6 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td></tr>
 
  <tr><td> checksum
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> update
 </td><td> =
 </td><td> true
 </td><td>
@@ -109,85 +103,13 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td>
 </td></tr>
 
- <tr><td> perms
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> executability
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
  <tr><td> acls
 </td><td> =
 </td><td> true
 </td><td>
 </td></tr>
 
- <tr><td> xattrs
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> owner
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> group
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> times
-</td><td> =
-</td><td> true
-</td><td> (set by Lsyncd by default)
-</td></tr>
-
- <tr><td> sparse
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> dry_run
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> whole_file
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> one_file_system
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> prune_empty_dirs
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> ignore_times
-</td><td> =
-</td><td> true
-</td><td>
-</td></tr>
-
- <tr><td> compress
+x <tr><td> compress
 </td><td> =
 </td><td> true
 </td><td>
@@ -199,10 +121,16 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td>
 </td></tr>
 
- <tr><td> protect_args
+ <tr><td> executability
 </td><td> =
 </td><td> true
-</td><td> (set by Lsyncd by default)
+</td><td>
+</td></tr>
+
+ <tr><td> ignore_times
+</td><td> =
+</td><td> true
+</td><td>
 </td></tr>
 
  <tr><td> ipv4
@@ -217,6 +145,36 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> 
 </td></tr>
 
+ <tr><td> one_file_system
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> owner
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> perms
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> protect_args
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
+ <tr><td> prune_empty_dirs
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
  <tr><td> rsh
 </td><td> =
 </td><td> COMMAND
@@ -227,6 +185,48 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> =
 </td><td> PATH
 </td><td> (path to rsync on remote host)
+</td></tr>
+
+ <tr><td> sparse
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> temp_dir
+</td><td> =
+</td><td> DIR
+</td><td>
+</td></tr>
+
+ <tr><td> times
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
+ <tr><td> update
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> verbose
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> whole_file
+</td><td> =
+</td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> xattrs
+</td><td> =
+</td><td> true
+</td><td>
 </td></tr>
 
  <tr><td> _extra
