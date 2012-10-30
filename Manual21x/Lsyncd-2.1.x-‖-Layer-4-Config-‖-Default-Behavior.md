@@ -155,7 +155,7 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> password_file
 </td><td> =
 </td><td> FILENAME
-</td><td>
+</td><td> (Lsyncd >= 2.1.2)
 </td></tr>
 
  <tr><td> perms
