@@ -61,16 +61,16 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 
 <table>
 
- <tr><td> binary
-</td><td> =
-</td><td> FILENAME
-</td><td> Lsyncd calls this binary as rsync (default: /usr/bin/rsync)
-</td></tr>
-
  <tr><td> acls
 </td><td> =
 </td><td> true
 </td><td>
+</td></tr>
+
+ <tr><td> binary
+</td><td> =
+</td><td> FILENAME
+</td><td> Lsyncd calls this binary as rsync (default: /usr/bin/rsync)
 </td></tr>
 
  <tr><td> checksum
@@ -121,12 +121,6 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td>
 </td></tr>
 
- <tr><td> links
-</td><td> =
-</td><td> true
-</td><td> (set by Lsyncd by default)
-</td></tr>
-
  <tr><td> ipv4
 </td><td> =
 </td><td> true
@@ -139,6 +133,13 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td> 
 </td></tr>
 
+
+ <tr><td> links
+</td><td> =
+</td><td> true
+</td><td> (set by Lsyncd by default)
+</td></tr>
+
  <tr><td> one_file_system
 </td><td> =
 </td><td> true
@@ -148,6 +149,12 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> owner
 </td><td> =
 </td><td> true
+</td><td>
+</td></tr>
+
+ <tr><td> password_file
+</td><td> =
+</td><td> FILENAME
 </td><td>
 </td></tr>
 
