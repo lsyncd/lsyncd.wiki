@@ -276,6 +276,34 @@ Additional to that ssh can be configured by the ```ssh``` parameter.
 
 </table>
 
+Example:
+```
+settings  {
+   logfile = "/var/log/lsyncd.log",
+   statusFile = "/var/log/lsyncd-status.log",
+   statusInterval = 20
+   }
+
+sync {
+   default.rsyncssh,
+   source="/srcdir",
+   host="remotehost",
+   excludeFrom="/etc/lsyncd.exclude",
+   targetdir="/dstdir",
+   rsync = {
+     archive = true,
+     compress = false,
+     whole_file = false
+   },
+      ssh = {
+        port     = 1234,
+    }
+}
+```
+Please note "," between ```rsync``` and ```ssh``` parameters set.
+
+
+
 Lsyncd will call ```xargs``` on the remote host to handle multiple tasks in a single connection. Xargs options can be specified by, just guessed it, the xargs parameter.
 
 <table>
