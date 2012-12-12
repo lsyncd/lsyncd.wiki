@@ -66,9 +66,9 @@ Actions are specified by the 6 keys:
 
 When there is no ```onMove``` or the move goes into or out of the observed directory tree, it is split into an ```onDelete``` of the move origin and an ```onCreate``` of the move destination. That is if either is within the observed directory tree.
 
-```onStartup``` will always block all other actions for this _Sync_ until completed, regardless how big ```maxProcesses``` is.
+`onStartup` will always block all other actions for this _Sync_ until completed, regardless how big `maxProcesses` is.
 
-The action to be taken is specified as a Lua string. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or '[[TEXT]] as used in ```onStartup``` in the example above. 
+The action to be taken is specified as a Lua string. Thus they can be delimited with anything Lua allows, these are 'TEXT', "TEXT", or ''[[TEXT]]&#x200d;' as used in `onStartup` in the example above. 
 
 Any action starting with a "/" results in the binary starting at the beginning directly being called by Lsyncd. For example
 
@@ -91,7 +91,7 @@ will expand to ```su user -c "/usr/bin/zip /usr/var/all.zip "source""``` which i
 
 ```Lua
   onCreate = function(event)
-    spawnShell('[[ su user -c "/usr/bin/zip /usr/var/all.zip \"$1\"" ]], event.sourceName)
+    spawnShell('[[ su user -c "/usr/bin/zip /usr/var/all.zip \\"$1\\"" ]], event.sourceName)
   end
 ```
 
