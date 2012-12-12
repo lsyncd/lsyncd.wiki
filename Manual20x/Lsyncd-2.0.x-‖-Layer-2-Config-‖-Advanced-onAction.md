@@ -88,35 +88,35 @@ Variables of the actions are given by the _event_ field. It has following fields
 </td></tr>
 
 <tr><td>    event.path
-</td><td>   see ^path of layer 2
+</td><td>   see ^path of layer 3
 </td></tr>
 
 <tr><td>    event.pathname
-</td><td>   see ^pathname of layer 2
+</td><td>   see ^pathname of layer 3
 </td></tr>
 
 <tr><td>    event.source
-</td><td>   see ^source of layer 2
+</td><td>   see ^source of layer 3
 </td></tr>
 
 <tr><td>    event.sourcePath
-</td><td>   see ^sourcePath of layer 2
+</td><td>   see ^sourcePath of layer 3
 </td></tr>
 
 <tr><td>    event.sourcePathname
-</td><td>   see ^sourcePathname of layer 2
+</td><td>   see ^sourcePathname of layer 3
 </td></tr>
 
 <tr><td>    event.target
-</td><td>   see ^target of layer 2
+</td><td>   see ^target of layer 3
 </td></tr>
 
 <tr><td>    event.targetPath
-</td><td>   see ^targetPath of layer 2
+</td><td>   see ^targetPath of layer 3
 </td></tr>
 
 <tr><td>    event.targetPathname
-</td><td>   see ^targetPathname of layer 2
+</td><td>   see ^targetPathname of layer 3
 </td></tr>
 
 </table>
