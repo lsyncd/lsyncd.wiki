@@ -30,6 +30,12 @@ Valid keys for settings are:
 </td><td> logs into this file
 </td></tr>
 
+ <tr><td> pidfile
+</td><td> =
+</td><td> FILENAME
+</td><td> logs PID into this file
+</td></tr>
+
  <tr><td> nodaemon
 </td><td> =
 </td><td> true
