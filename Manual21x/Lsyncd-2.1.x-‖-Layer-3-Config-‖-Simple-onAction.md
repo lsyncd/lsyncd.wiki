@@ -14,7 +14,7 @@ bash = {
     onModify = "cp -r ^sourcePathname ^targetPathname",
     onDelete = "rm -rf ^targetPathname",
     onMove   = "mv ^o.targetPathname ^d.targetPathname",
-    onStartup = '[[ if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]],
+    onStartup = '[[ if [ "$(ls -A ^source)" ]; then cp -r ^source* ^target; fi]]',
 }
 ```
 
