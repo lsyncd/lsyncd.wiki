@@ -31,9 +31,9 @@ Logs a message into file/stdout/syslog. The first parameter is the logging categ
 
 spawn(Event, Binary, ...)
 --------------------------
-Spawns a new process associated with the event (or event list, see below) as first parameter. The second parameter specifies to binary to call. All others are arguments for the binary. 
+Spawns a new process associated with the event (or event list, see below) as first parameter. The second parameter specifies a binary to call. All others are arguments for the binary. 
 
-If the third parameter is "<" it and the forth will not be passed as argument to the binary. The forth parameter is a string that will piped through stdin to the binary.
+If the third parameter is "<", then along with fourth parameter they will not be passed as arguments to the binary. The fourth parameter is a string that will piped through stdin to the binary.
 
 Do not use Lua's ```os.execute``` as opposed to Lsyncd's ```spawn()``` it will block and thus block the whole Lsyncd daemon until the command is completed. Lsyncd's ```spawn``` on the other hand returns immediately while the child process runs.
 
