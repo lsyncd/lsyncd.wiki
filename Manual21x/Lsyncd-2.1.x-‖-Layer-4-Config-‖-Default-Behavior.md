@@ -52,7 +52,7 @@ sync {
     rsync     = {
         binary   = "/usr/local/bin/rsync",
         archive  = true,
-        compress = true,
+        compress = true
     }
 }
 ```
@@ -295,12 +295,12 @@ sync {
      compress = false,
      whole_file = false
    },
-      ssh = {
-        port     = 1234,
-    }
+   ssh = {
+     port = 1234
+   }
 }
 ```
-Please note "," between ```rsync``` and ```ssh``` parameters set.
+Please note the comma between the ```rsync``` parameter set and the ```ssh``` parameter set.
 
 
 
