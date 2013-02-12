@@ -394,25 +394,25 @@ Valid values for ```delete``` are:
  <tr><td> delete
 </td><td> =
 </td><td> true
-</td><td> Default. Lsyncd will delete on the target whatever is not in the source. At startup and whats being deleted during normal operation.
+</td><td> Default. Lsyncd will delete on the target whatever is not in the source. At startup and during normal operation.
 </td></tr>
 
  <tr><td> delete
 </td><td> =
 </td><td> false
-</td><td> Lsyncd will not delete any files on the target. Not on and startup nor on normal operation. (Overwrites are possible tough)
+</td><td> Lsyncd will not delete any files on the target, neither on startup nor during normal operation. (Overwrites are possible, though.)
 </td></tr>
 
  <tr><td> delete
 </td><td> =
 </td><td> 'startup'
-</td><td> Lsyncd will delete files on the target when it starts up but not on normal operation.
+</td><td> Lsyncd will delete files on the target when it starts up, but not during normal operation.
 </td></tr>
 
  <tr><td> delete
 </td><td> =
 </td><td> 'running'
-</td><td> Lsyncd will not delete files on the target when it starts up but will delete those that are removed during normal operation.
+</td><td> Lsyncd will not delete files on the target when it starts up, but will delete files that are removed during normal operation.
 </td></tr>
 
 </table>
