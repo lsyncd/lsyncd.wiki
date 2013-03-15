@@ -14,7 +14,7 @@
 
   * Lsyncd 2.x does no longer halt and wait for a return of its child processes. The kernel's inotify queue will thus continuously being drained making _Overflows_ less likely.
 
-  * The format of the config file has changed completely. Instead of XML, the configuration file has to be valid [http://www.lua.org/ Lua syntax]. 
+  * The format of the config file has changed completely. Instead of XML, the configuration file has to be valid [Lua syntax](http://www.lua.org/).
 
   * Consequently Lsyncd 2 has no binding to libxml2 anymore, but instead liblua5.1
 
