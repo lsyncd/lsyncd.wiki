@@ -1,4 +1,4 @@
-**[Lsyncd 2.0.x Manual Contents](Manual to Lsyncd 2.0.*)**
+**[Lsyncd 2.0.x Manual Contents](Manual to Lsyncd 2.0.x)**
 
  + [Compiling](Lsyncd 2.0.x ‖ Compiling)
  + [Invoking](Lsyncd 2.0.x ‖ Invoking)
