@@ -7,6 +7,28 @@
 Layer 4 Examples
 ----------------
 
+bash sync:
+<pre>
+sync{bash, source="/home/lonewolf/teste1", target="/home/lonewolf/teste2"}
+</pre>
+
+rsyncssh option:
+
+<pre>
+sync{default.rsyncssh,
+        source="/var/www/live_site_resources",
+        host="192.168.129.90",
+        targetdir="/var/www/live_site_resources",
+        delete="running",
+        exclude={ ".*", "*.tmp" },
+        rsync = {
+                compress = false,
+                checksums = false,
+                _extra = {"--bwlimit=50000"},
+        }
+}
+</pre>
+
 Layer 3 Examples
 ----------------
  * [GForce](Lsyncd 2.1.x ‖ Example ‖ GForce): forces a local directory tree to be read/writable by a group.
