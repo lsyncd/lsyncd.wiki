@@ -149,7 +149,7 @@ A few words on the startup of the example. It looks a little more complicated, b
 By default Lsyncd ignores all exit codes except onStartup which must return 0 for it to continue. You can change this behavior by adding a ```exitcodes``` table.
 
 ```Lua
-    exitcodes = {[1] = "again", [2] = "die"}
+    exitcodes = {[0] = "ok", [1] = "again", [2] = "die"}
 ```
 The keys specify for the exit code the string of the desired action. 
 
