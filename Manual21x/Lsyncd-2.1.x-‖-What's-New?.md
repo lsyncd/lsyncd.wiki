@@ -10,11 +10,11 @@
 
 * ```ssh``` is now a parameter for further customization just like rsync. Currently it only allows binary, port.
 
-* Lsyncd's default syncs now implement a ```checkgauge```. This means any parameters to ```sync{}``` not known to respective default implementation will now raise and error instead of silently ignore it.
+* Lsyncd's default syncs now implement a ```checkgauge```. This means that any parameters to ```sync{}``` not known to the respective default implementation will now raise an error (instead of being ignored).
 
 * Lsyncd 2.1 will exit with exitcode 143 after it received a SIGTERM and all child processes finished.
 
-* By users request, Lsyncd default implementations now accept 'running' and 'startup' as additional options to ```delete```.
+* By users' request, Lsyncd default implementations now accept 'running' and 'startup' as additional options to ```delete```.
 
 * Lsyncd 2.1 is compatible with Lua 5.2 as well as 5.1, as long as the Lua 5.2 has been compiled with ```LUA_COMPAT_ALL```. Future Lsyncd versions might drop compatibility with 5.1
 
