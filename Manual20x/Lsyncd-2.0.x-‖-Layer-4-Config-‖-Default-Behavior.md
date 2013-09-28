@@ -34,7 +34,7 @@ In the following, the two default behaviors that you can select from are explain
 
 default.rsync
 -------------
-The default rsync configuration will aggregate events up to 20 seconds or 1000 separate uncollapsible events, which ever happens first. Then it will spawn one rsync with a filter of all files that actually changed. The filter list is transfered trough a pipe. A call from Lsyncd to rsync will thus look like this:
+The default rsync configuration will aggregate events up to 20 seconds or 1000 separate uncollapsible events, which ever happens first. Then it will spawn one rsync with a filter of all files that actually changed. The filter list is transfered through a pipe. A call from Lsyncd to rsync will thus look like this:
 
 ```shell
 /usr/bin/rsync -ltsd --delete --include-from=- --exclude=* SOURCE TARGET
