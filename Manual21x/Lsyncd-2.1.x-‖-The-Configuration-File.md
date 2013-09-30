@@ -51,7 +51,7 @@ Valid keys for settings are:
  <tr><td> statusInterval
 </td><td> =
 </td><td> NUMBER
-</td><td> writes the status file at shortest after this number of seconds has passed
+</td><td> writes the status file at shortest after this number of seconds has passed (default: 10)
 </td></tr>
 
  <tr><td> logfacility
