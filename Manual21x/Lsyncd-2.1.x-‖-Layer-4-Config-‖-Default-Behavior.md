@@ -316,7 +316,7 @@ Lsyncd will call ```xargs``` on the remote host to handle multiple tasks in a si
 
  <tr><td> delimiter
 </td><td> =
-</td><td> DELIMTER
+</td><td> DELIMITER
 </td><td> delimiting character to separate filenames. By default the 0 character is used. Very old holds may need newline instead.
 </td></tr>
 
