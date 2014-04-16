@@ -63,6 +63,7 @@ sync {
     rsyncOpts = {"-ltus", "--numeric-ids", "--bwlimit=10000"}
 }
 ```
+Note: In version prior to 2.0.5, ```rsyncOpts``` was called ```rsyncOps``` and unknown options are silently ignored.
 
 default.rsyncssh
 ----------------
