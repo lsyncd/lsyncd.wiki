@@ -20,6 +20,9 @@ settings {
 }
 ```
 
+**Caution**
+If you are upgrading from 2.0.x, please notice that `settings` became a function from a variable, so you **MUST** delete the equal sign '=' between `settings` and the `{`.
+
 Valid keys for settings are:
 
 <table>
