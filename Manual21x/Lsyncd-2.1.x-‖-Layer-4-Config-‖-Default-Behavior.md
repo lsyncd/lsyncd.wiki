@@ -278,11 +278,11 @@ Additional to that ssh can be configured by the ```ssh``` parameter.
 
 Example:
 ```
-settings  {
-   logfile = "/var/log/lsyncd.log",
-   statusFile = "/var/log/lsyncd-status.log",
-   statusInterval = 20
-   }
+settings {
+    logfile = "/var/log/lsyncd.log",
+    statusFile = "/var/log/lsyncd-status.log",
+    statusInterval = 20
+}
 
 sync {
    default.rsyncssh,
@@ -302,6 +302,8 @@ sync {
 ```
 Please note the comma between the ```rsync``` parameter set and the ```ssh``` parameter set.
 
+**Caution**
+If you are upgrading from 2.0.x, please notice that `settings` became a function from a variable, so you **MUST** delete the equal sign '=' between `settings` and the `{`.
 
 
 Lsyncd will call ```xargs``` on the remote host to handle multiple tasks in a single connection. Xargs options can be specified by, just guessed it, the xargs parameter.
