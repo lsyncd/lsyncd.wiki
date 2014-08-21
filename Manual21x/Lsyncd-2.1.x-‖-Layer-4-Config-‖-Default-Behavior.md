@@ -387,7 +387,7 @@ Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler
 
 Deletions
 ---------
-By default Lsyncd will delete files on the target that are not present at the source since this is a fundamental part of the idea of keeping the target in sync with the source. However, many users requested exceptions for this out of various reasons, so all default implementations take ```delete``` as additional parameter. 
+By default Lsyncd will delete files on the target that are not present at the source since this is a fundamental part of the idea of keeping the target in sync with the source. However, many users requested exceptions for this, for various reasons, so all default implementations take ```delete``` as an additional parameter. 
 
 Valid values for ```delete``` are:
 
@@ -396,13 +396,13 @@ Valid values for ```delete``` are:
  <tr><td> delete
 </td><td> =
 </td><td> true
-</td><td> Default. Lsyncd will delete on the target whatever is not in the source. At startup and whats being deleted during normal operation.
+</td><td> Default. Lsyncd will delete on the target whatever is not in the source. At startup and what's being deleted during normal operation.
 </td></tr>
 
  <tr><td> delete
 </td><td> =
 </td><td> false
-</td><td> Lsyncd will not delete any files on the target. Not on and startup nor on normal operation. (Overwrites are possible tough)
+</td><td> Lsyncd will not delete any files on the target. Not on startup nor on normal operation. (Overwrites are possible though)
 </td></tr>
 
  <tr><td> delete
