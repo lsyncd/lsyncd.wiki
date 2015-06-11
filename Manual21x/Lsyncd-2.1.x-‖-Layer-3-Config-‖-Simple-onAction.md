@@ -1,9 +1,10 @@
+#Layer 3
 &nbsp;
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.x ‖ Layer 4 Config ‖ Default Behavior)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.x ‖ Layer 2 Config ‖ Advanced onAction)
 </center>
-
+##Simple onAction
 In this layer, custom configurations can be created. This example will use bash commands to keep a local directory in sync.
 
 ```Lua
@@ -34,6 +35,7 @@ Now the table is filled with entries. Every entry having a key left of the equal
 
 And a comma is needed since to mark the end of an entry.
 
+##Actions
 Actions are specified by the 6 keys: 
 
 <table>
@@ -77,6 +79,7 @@ Any action starting with a "/" instructs Lsyncd to directly call the binary file
 
 will add any newly created and modified files to /usr/var/all.zip using absolute path names. Any action not starting with a "/" will result in Lsyncd spawning a shell to execute the action as command.
 
+##Variables
 Variable arguments are specified with the caret symbol ^. It has been chosen over $ or other symbols to be less conflicting with standard shell conventions. 
 
 Note that variables will always be implicitly quoted in double quotes, so if you want them to be a part of another double-quoted string, you will have to go one layer deeper, e.g. 
@@ -94,8 +97,7 @@ will expand to ```su user -c "/usr/bin/zip /usr/var/all.zip "source""``` which i
 ```
 
 
-All possible variables:
-
+##All possible variables
 <table>
 
  <tr><td> ^source
@@ -139,7 +141,7 @@ From the example above, it moves the file or directory in the target directory.
     onMove   = "mv ^o.targetPathname ^d.targetPathname",
 ```
 
-
+##Execution control (exit codes)
 A few words on the startup of the example. It looks a little more complicated, but it is just some bash scripting, nothing Lsyncd specific. It simply does a recursive copy of the source to the target, but first tests if there is anything in the source file. Otherwise the command returns a non-zero error code.
 
 ```Lua
