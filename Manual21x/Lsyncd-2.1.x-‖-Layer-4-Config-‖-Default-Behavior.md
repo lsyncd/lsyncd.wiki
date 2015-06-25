@@ -103,6 +103,18 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
 </td><td>
 </td></tr>
 
+ <tr><td> exclude
+</td><td> =
+</td><td> PATTERN
+</td><td> TABLE of PATTERNs also allowed
+</td></tr>
+
+ <tr><td> excludeFrom
+</td><td> =
+</td><td> FILENAME
+</td><td>
+</td></tr>
+
  <tr><td> executability
 </td><td> =
 </td><td> true
