@@ -3,9 +3,9 @@
 [![Image|align=left|float](Manual20x/prev.png)](Lsyncd 2.1.x ‖ The Configuration File)
 [![Image|align=right|float](Manual20x/next.png)](Lsyncd 2.1.x ‖ Layer 3 Config ‖ Simple onAction)
 </center>
-You can simply choose from a set of default implementations. There are currently three default implementations to choose from: __rsync__, __rsyncssh__ and __direct__.
+You can simply choose from a set of three default implementations which are: __rsync__, __rsyncssh__ and __direct__.
 
-To sync a local directory using default rsync behavior, just add this to a config file:
+To sync a local directory using the default rsync behavior, just add this to a config file:
 
 ```Lua
 sync {
@@ -15,9 +15,9 @@ sync {
 }
 ```
 
-The order of the arguments is of no importance. If target is a local directory, take care that it is an absolute pathname. You can add several syncs that way. The source dirs may be identical or one a subdirectory of another. ```source``` is a universal parameter that must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Optionally you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
+The order of the arguments is of no importance. If target is a local directory, take care that it is an absolute pathname. You can add multiple syncs that way. The source directories may be identical or differ without problems. ```source``` is an universal parameter that must be given for every sync. All other ```sync``` parameters can differ depending on the behavior selected. Optionally you can override the default or settings values ```maxDelays``` or ```maxProcesses``` per _Sync_. 
 
-One can also skip the initial rsync process by overriding the default ```init``` function with false:
+One can also skip the initial rsync process by setting the default ```init``` function to false:
 
 ```Lua
 sync {
@@ -28,7 +28,7 @@ sync {
 }
 ```
 
-This is an optimization which can be dangerous; so, please use only if you are sure that source and target are synchronized when Lsyncd is started.
+This is an optimization which can be dangerous; so, please use it only if you are sure that source and target are synchronized when Lsyncd is started.
 
 The default behaviors you can select from are following:
 
@@ -57,7 +57,7 @@ sync {
 }
 ```
 
-Following a table of options for the ```rsync``` parameter are. Please look up on the Rsync documentation for in depth explanation of the options.
+Below is a table of options for the ```rsync``` parameter. Please have a look at the Rsync documentation for an in depth explanation.
 
 <table>
 
@@ -251,20 +251,20 @@ Following a table of options for the ```rsync``` parameter are. Please look up o
  <tr><td> _extra
 </td><td> =
 </td><td> TABLE of STRINGS
-</td><td> If absolutely needed additional arguments can be specified as a TABLE of STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by above options, please request it from the Lsyncd project. Most notably, do not add here -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd &lt;-&gt; Rsync communication.
+</td><td> If absolutely needed, additional arguments can be specified as a TABLE of STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by the above options, please request it via a feature request on the project website. Most notably, do not add -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd &lt;-&gt; Rsync communication.
 </td></tr>
 
 </table>
 
 default.rsyncssh
 ----------------
-This configuration differs from standard rsync in that it uses ssh commands to move files or directories locally at the target instead of transferring them over the wire. This configuration does spawn Rsync processes like default.rsync but additionally will spawn ```/usr/bin/ssh HOST mv ORIGIN DESTINATION``` commands. 
+This configuration differs from the standard rsync configuration in that it uses ssh commands to move files or directories locally at the target host instead of deleting and transferring again. This configuration does spawn Rsync processes like default.rsync but additionally will spawn ```/usr/bin/ssh HOST mv ORIGIN DESTINATION``` commands. 
 
 Different to default.rsync it does not take an uniform ```target``` parameter, but needs ```host``` and ```targetdir``` separated.
 
 Rsync's options can be changed with the ```rsync``` parameter like in default.rsync described above.
 
-Additional to that ssh can be configured by the ```ssh``` parameter.
+Additional to that ssh can be configured via the ```ssh``` parameter.
 
 <table>
 
@@ -277,7 +277,7 @@ Additional to that ssh can be configured by the ```ssh``` parameter.
  <tr><td> port
 </td><td> =
 </td><td> PORT
-</td><td> Adds --port=PORT to the call to ssh.
+</td><td> Adds --port=PORT to the ssh call.
 </td></tr>
 
  <tr><td> _extra
@@ -356,7 +356,7 @@ sync {
 
 default.direct
 -------------
-Default.direct can be used to keep two local directories in sync with better performance than simply using default.rsync. Default.direct uses on startup rsync just like default.rsync to initially synchronize the target directory with the source directory. However, during normal operation default.direct uses /bin/cp, /bin/rm and /bin/mv to keep the synchronization. All parameters are just like default.rsync.
+Default.direct can be used to keep two local directories in sync with better performance than using default.rsync. Default.direct uses (just like default.rsync) rsync on startup to initially synchronize the target directory with the source directory. However, during normal operation default.direct uses /bin/cp, /bin/rm and /bin/mv to keep the synchronization. All parameters are just like default.rsync.
 
 Example:
 
@@ -388,7 +388,7 @@ Two additional parameters can be specified to sync{}:
 
 </table>
 
-Exclusion rules are modeled after rsync's exclusion patterns. Just a bit simpler. Lsyncd supports this features:
+Exclusion rules are modeled after rsync's exclusion patterns but are a bit simpler. Lsyncd supports these features:
 
  * Generally if any part of the pathname (see below Layer 3) of an event matches the text, it is excluded. E.g. the file "/bin/foo/bar" matches the rule "foo".
  * If the rule starts with a slash, it will only be matched at the beginning of the pathname
