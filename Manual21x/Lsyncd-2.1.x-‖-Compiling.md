@@ -7,12 +7,10 @@
 Building Lsyncd is a straight forward standard process for Unix packages. Unpack the downloaded tar.gz file and run:
 
 ```shell
-./configure
+cmake .
 make
 sudo make install
 ```
-
-When you grabbed the source directly from github, run ```./autogen.sh``` first.
 
 <center>
 [![Image|align=left|float](Manual20x/prev.png)](Manual-to-Lsyncd-2.1.x)
