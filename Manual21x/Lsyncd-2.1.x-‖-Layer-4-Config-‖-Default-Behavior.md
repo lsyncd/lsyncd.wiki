@@ -49,6 +49,7 @@ sync {
     default.rsync,
     source    = "/home/user/src/",
     target    = "foohost.com:~/trg/",
+    delay     = 15, 
     rsync     = {
         binary   = "/usr/local/bin/rsync",
         archive  = true,
@@ -95,12 +96,6 @@ Below is a table of options for the ```rsync``` parameter. Please have a look at
 </td><td> =
 </td><td> true
 </td><td>
-</td></tr>
-
- <tr><td> delay
-</td><td> =
-</td><td> &lt;num&gt;
-</td><td> Seconds. Somebody put here it's default value.
 </td></tr>
 
  <tr><td> dry_run
