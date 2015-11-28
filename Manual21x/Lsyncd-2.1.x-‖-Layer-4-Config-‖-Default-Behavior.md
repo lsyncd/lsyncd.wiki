@@ -256,8 +256,8 @@ Below is a table of options for the ```rsync``` parameter. Please have a look at
 
  <tr><td> _extra
 </td><td> =
-</td><td> TABLE of STRINGS
-</td><td> If absolutely needed, additional arguments can be specified as a TABLE of STRINGS. Note that the underscore highlights this as workaround. If you need something that is not covered by the above options, please request it via a feature request on the project website. Most notably, do not add -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd &lt;-&gt; Rsync communication.
+</td><td> TABLE of STRINGS.
+</td><td> If absolutely needed, additional arguments can be specified as a TABLE of STRINGS(example: <tt>{ "--omit-dir-times", "--omit-link-times" }</tt>). Note that the underscore highlights this as workaround. If you need something that is not covered by the above options, please request it via a feature request on the project website. Most notably, do not add -r for recursive or -a which implies recursive, since Lsyncd will handle that by itself. Additionally do not add -R for relative, which will ruin Lsyncd &lt;-&gt; Rsync communication.
 </td></tr>
 
 </table>
