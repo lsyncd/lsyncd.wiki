@@ -97,6 +97,12 @@ Below is a table of options for the ```rsync``` parameter. Please have a look at
 </td><td>
 </td></tr>
 
+ <tr><td> delay
+</td><td> =
+</td><td> <num>
+</td><td> Somebody put here it's default value.
+</td></tr>
+
  <tr><td> dry_run
 </td><td> =
 </td><td> true
