@@ -99,8 +99,8 @@ Below is a table of options for the ```rsync``` parameter. Please have a look at
 
  <tr><td> delay
 </td><td> =
-</td><td> <num>
-</td><td> Somebody put here it's default value.
+</td><td> &lt;num&gt;
+</td><td> Seconds. Somebody put here it's default value.
 </td></tr>
 
  <tr><td> dry_run
