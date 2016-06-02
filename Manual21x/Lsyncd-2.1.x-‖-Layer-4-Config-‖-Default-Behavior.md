@@ -406,7 +406,7 @@ Exclusion rules are modeled after rsync's exclusion patterns but are a bit simpl
 
 Example:
 
-```
+```Lua
 sync {
     default.rsync,
     source    = "/home/user/src/",
