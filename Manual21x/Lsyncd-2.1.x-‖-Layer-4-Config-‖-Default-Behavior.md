@@ -404,6 +404,17 @@ Exclusion rules are modeled after rsync's exclusion patterns but are a bit simpl
  * ```*``` matches zero or more characters that are not a slash
  * ```**``` matches zero or more characters, this can be slashes.
 
+Example:
+
+```
+sync {
+    default.rsync,
+    source    = "/home/user/src/",
+    targetdir = "/home/user/dst/",
+    exclude = { '.bak' , '.tmp' }
+}
+```
+
 Deletions
 ---------
 By default Lsyncd will delete files on the target that are not present at the source since this is a fundamental part of the idea of keeping the target in sync with the source. However, many users requested exceptions for this, for various reasons, so all default implementations take ```delete``` as an additional parameter. 
