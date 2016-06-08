@@ -1,2 +1,1 @@
-* **Can Lsyncd be used for bidirectional mirroring?** Lsyncd is not designed for bidirectional mirroring, but some projects try to build bidirectional mirroring on top of Lsyncd, e.g. [a combination of csync2 and Lsyncd](https://www.axivo.com/community/threads/lightning-fast-synchronization-with-csync2-and-lsyncd.121/).
-* **How much RAM does Lsyncd need?** The number of mirrored directories is the relevant variable because a Linux watch is created for each directory. Roughly 1-2 KB (including administrative overhead) is needed per directory.
+The manual has moved to [[https://axkibe.github.io/lsyncd/]]
