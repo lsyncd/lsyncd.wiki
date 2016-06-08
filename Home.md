@@ -1,7 +1,1 @@
-Lsyncd Wiki
-===========
-# -> [[Manual to Lsyncd 2.1.x]]
-# -> [[Manual to Lsyncd 2.0.x]]
-* **[[FAQ]]**
-* **[[Media Review]]**
-
+The manual has moved to [[https://axkibe.github.io/lsyncd/]]
